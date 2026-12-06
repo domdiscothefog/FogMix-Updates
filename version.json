@@ -1,6 +1,6 @@
 {
-  "version": "V0.25",
-  "file": "FogMix_Setup_V0.25.exe",
-  "sha256": "57e6641737b374243ce8eea304b12dc865c2a52d68245855350e2ebdc0f44d6e",
-  "notes": "Aufgeräumte Decks, Einstellungsfenster mit Seitenleiste, Skins mit Vorschau."
+  "version": "V0.26",
+  "file": "FogMix_Setup_V0.26.exe",
+  "sha256": "4dcac378deae49984e578f40b6b2b45a8f5bff166d06292ca9d1c598bdb54c58",
+  "notes": "Neue Seite Klang (Pegel-Automatik, Mehrband, Bass, Profile). Automix startet den Folgetitel beim ersten Cue-Punkt."
 }
