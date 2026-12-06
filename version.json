@@ -1,6 +1,6 @@
 {
-  "version": "V0.30",
-  "file": "FogMix_Setup_V0.30.exe",
-  "sha256": "74e26c66ca5017def80d43eda0bbf6746f337e7c809d945a5ab7d439ddb0f7c5",
-  "notes": "Start im Vollbild, geordnete Fenster mit Zurück zu den Einstellungen, Seite Funktionen (Bewertung, Notfall, Abend, Aufnahme schaltbar), farbiger Crossfader, geordneter Kanalzug, vollständige Anleitung mit Bildern."
+  "version": "V0.31",
+  "file": "FogMix_Setup_V0.31.exe",
+  "sha256": "e43bdc166c597819ff78679b7e8cedf0c84e7fb9fc23217de0034092f1645be2",
+  "notes": "Neu: Einstieg. FogMix hört über das Rechner-Mikrofon mit, erkennt die letzten Titel aus deiner Bibliothek und schlägt passende Titel für deinen Einstieg vor. Alles läuft lokal."
 }
