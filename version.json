@@ -1,6 +1,6 @@
 {
-  "version": "V0.24",
-  "file": "FogMix_Setup_V0.24.exe",
-  "sha256": "6a677269e54d02dc13710d31ac17595aefc37d703d7fdfcbb090c5580b1e6e1e",
-  "notes": "Neues Einstellungsfenster mit Seitenleiste, Skins mit Vorschau, Setup-Assistent mit Fenster."
+  "version": "V0.25",
+  "file": "FogMix_Setup_V0.25.exe",
+  "sha256": "57e6641737b374243ce8eea304b12dc865c2a52d68245855350e2ebdc0f44d6e",
+  "notes": "Aufgeräumte Decks, Einstellungsfenster mit Seitenleiste, Skins mit Vorschau."
 }
