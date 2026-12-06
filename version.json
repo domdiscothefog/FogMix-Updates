@@ -1,6 +1,6 @@
 {
-  "version": "V0.29",
-  "file": "FogMix_Setup_V0.29.exe",
-  "sha256": "31b2a5e05d62ed40f0178625d202445201c48b1fb59e12ea9078a7b33e7055b7",
-  "notes": "Alle Fenster neu gestaltet (Hilfe, Ton und Geräte, Automix, Mix-Editor, Funktionen), Zurück zu den Einstellungen, Anleitung mit Schließen-Knopf, Seite Über, Cue-Marken in der Wellenform."
+  "version": "V0.30",
+  "file": "FogMix_Setup_V0.30.exe",
+  "sha256": "74e26c66ca5017def80d43eda0bbf6746f337e7c809d945a5ab7d439ddb0f7c5",
+  "notes": "Start im Vollbild, geordnete Fenster mit Zurück zu den Einstellungen, Seite Funktionen (Bewertung, Notfall, Abend, Aufnahme schaltbar), farbiger Crossfader, geordneter Kanalzug, vollständige Anleitung mit Bildern."
 }
