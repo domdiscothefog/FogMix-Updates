@@ -1,6 +1,6 @@
 {
-  "version": "V0.26",
-  "file": "FogMix_Setup_V0.26.exe",
-  "sha256": "4dcac378deae49984e578f40b6b2b45a8f5bff166d06292ca9d1c598bdb54c58",
-  "notes": "Neue Seite Klang (Pegel-Automatik, Mehrband, Bass, Profile). Automix startet den Folgetitel beim ersten Cue-Punkt."
+  "version": "V0.29",
+  "file": "FogMix_Setup_V0.29.exe",
+  "sha256": "31b2a5e05d62ed40f0178625d202445201c48b1fb59e12ea9078a7b33e7055b7",
+  "notes": "Alle Fenster neu gestaltet (Hilfe, Ton und Geräte, Automix, Mix-Editor, Funktionen), Zurück zu den Einstellungen, Anleitung mit Schließen-Knopf, Seite Über, Cue-Marken in der Wellenform."
 }
