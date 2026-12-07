@@ -1,6 +1,6 @@
 {
-  "version": "V1.13",
-  "file": "FogMix_Setup_V1.13.exe",
-  "sha256": "f897caaf5099e057ea30778e66e001f592467100b4604a8860305884e7d83a69",
-  "notes": "Freier Platz am Ende der Automix-Liste."
+  "version": "V1.14",
+  "file": "FogMix_Setup_V1.14.exe",
+  "sha256": "fec25a49339569bdc35c2ccb5e3c4bd1cd256c0262e90ceb305c053d74265de1",
+  "notes": "Visuals einstellbar: Wechselzeit, Bilder, Farben, Empfindlichkeit."
 }
