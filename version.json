@@ -1,6 +1,6 @@
 {
-  "version": "V0.67",
-  "file": "FogMix_Setup_V0.67.exe",
-  "sha256": "fed840e6c474ba99fc2445ff82c754857b2637d967d6a291cf37329410f14dec",
-  "notes": "Ton-Wächter: Audio-Anzeige AUS und Neustart per Klick."
+  "version": "V0.68",
+  "file": "FogMix_Setup_V0.68.exe",
+  "sha256": "b9406d3e526077987cff714a613449e9f3d4d95b8c8c7fedf0310df94c7ecac2",
+  "notes": "Titelbewertung neben dem Mischpult, Mix-Bewertung wieder unten rechts."
 }
