@@ -1,6 +1,6 @@
 {
-  "version": "V0.77",
-  "file": "FogMix_Setup_V0.77.exe",
-  "sha256": "4b2f4126e7534f1b97ecb8dfe786cf183d4ec50bb3310b853e515b7e60666f0d",
-  "notes": "Uhrzeit in der Automix-Liste auch bei stehender Musik."
+  "version": "V0.78",
+  "file": "FogMix_Setup_V0.78.exe",
+  "sha256": "e4d202bc1b1ef47af61ef375158b87cd81196c8594dad4b8f1f9e9973962e997",
+  "notes": "Kreuz zum Löschen im Suchfeld der Bibliothek."
 }
