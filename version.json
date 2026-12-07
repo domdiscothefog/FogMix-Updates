@@ -1,6 +1,6 @@
 {
-  "version": "V0.95",
-  "file": "FogMix_Setup_V0.95.exe",
-  "sha256": "4d65c80a8bb02d7f563926459b17181bad3783915e125734ce88fe34e7defc7b",
-  "notes": "Deezer-Playlist-Import: Link einfuegen, Titel werden mit der Bibliothek verglichen."
+  "version": "V0.96",
+  "file": "FogMix_Setup_V0.96.exe",
+  "sha256": "469be4e511381c1e3b9bb1d437e87ded99cf5d70527914398ab12d9ba9263245",
+  "notes": "Automix ueberblendet auch bei leerer Liste (Vorschlag wird vorgeladen)."
 }
