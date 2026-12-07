@@ -1,6 +1,6 @@
 {
-  "version": "V0.75",
-  "file": "FogMix_Setup_V0.75.exe",
-  "sha256": "56e3f0a3141b1248813bc2afbd48d87c965b7ee5149833da507811d61eaf62a5",
-  "notes": "Fernbedienung: Windows-Freigabe per Knopf, passende Adresse zuerst."
+  "version": "V0.76",
+  "file": "FogMix_Setup_V0.76.exe",
+  "sha256": "448869765b9ba656d4a0fa2fb7aa585f90cdc80a0ae2e9ac624af127f0bf8079",
+  "notes": "Sitzung fortsetzen liest die Musikordner selbst ein."
 }
