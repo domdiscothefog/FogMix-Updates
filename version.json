@@ -1,6 +1,6 @@
 {
-  "version": "V0.80",
-  "file": "FogMix_Setup_V0.80.exe",
-  "sha256": "85781b3571cfc96c571415bb317eee2a820cc118bdaaee6b199d5471d4503b20",
-  "notes": "Größerer Audio-Puffer, damit die Musik nicht stockt."
+  "version": "V0.81",
+  "file": "FogMix_Setup_V0.81.exe",
+  "sha256": "4a3f9542cfc5f0fa7e3e04724b384ba4650936aecfc6b32510d923948e7f6870",
+  "notes": "Musikordner erscheinen beim Einlesen sofort, Fehler werden genannt."
 }
