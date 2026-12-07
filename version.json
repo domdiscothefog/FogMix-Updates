@@ -1,6 +1,6 @@
 {
-  "version": "V1.09",
-  "file": "FogMix_Setup_V1.09.exe",
-  "sha256": "1e6d0ebd8a2635176bb04f906e67f5692c1a9c4ef9d436994469fcf87610bab9",
-  "notes": "Rechtsklick auf die Platte: Anzeige in Platte, oben und unten einstellbar."
+  "version": "V1.10",
+  "file": "FogMix_Setup_V1.10.exe",
+  "sha256": "5e4a1df0aef0becb95e62759845e6098a6641163af7996af0ee51f2d5e819c40",
+  "notes": "Gemeinsames Lernen ueber einen gemeinsamen Ordner (NAS)."
 }
