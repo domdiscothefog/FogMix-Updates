@@ -1,6 +1,6 @@
 {
-  "version": "V1.04",
-  "file": "FogMix_Setup_V1.04.exe",
-  "sha256": "826e06d5c35de4676cc88fa63dfd3a567debc49f0098f23338873097f09b4459",
-  "notes": "Einzelne Titel ausblenden (Rechtsklick in der Bibliothek)."
+  "version": "V1.05",
+  "file": "FogMix_Setup_V1.05.exe",
+  "sha256": "6f34698275b75fd73d919538b43d9bf49769ce7e6fce206517f7db1e0f246dfe",
+  "notes": "Taktanzeige und Puls gleichen die Ausgabeverzoegerung aus."
 }
