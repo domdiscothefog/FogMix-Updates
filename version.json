@@ -1,6 +1,6 @@
 {
-  "version": "V0.32",
-  "file": "FogMix_Setup_V0.32.exe",
-  "sha256": "a4e9551a9ed2cd27e1f68dd29ca194923e6568ea674f07c6f9ded91f0234fdfc",
-  "notes": "Neu: Licht-Knöpfe unter dem Mixer (MIDI-Noten an Sunlite, z. B. Strobe halten). Fehler behoben: Einstellungsfenster verrutschte nach dem Ausschalten einer Funktion."
+  "version": "V0.33",
+  "file": "FogMix_Setup_V0.33.exe",
+  "sha256": "f9822885faf16999ee279be70daea2b4ced1d39a29479817904b52acedd2fb76",
+  "notes": "FogMix startet zuverlässig im Vollbild (beim ersten Klick oder Tastendruck, falls Edge die Startoption ignoriert). Ausschalten unter Optionen → Vollbild oder mit F11."
 }
