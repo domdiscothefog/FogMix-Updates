@@ -1,6 +1,6 @@
 {
-  "version": "V0.39",
-  "file": "FogMix_Setup_V0.39.exe",
-  "sha256": "a228278ab443b9ce97c08d9ade913582d8d7a98b8ea8e465c433c470e85b7a5e",
-  "notes": "Neu: Mix-Bewertung. Nach jedem Übergang bewertest du den Mix (Gut, Ging so, Schlecht, mit Gründen). Die Mix-Auswertung zeigt später, was funktioniert."
+  "version": "V0.40",
+  "file": "FogMix_Setup_V0.40.exe",
+  "sha256": "c9d24250d1c9d013135fbb2ba63a3a6f6d47f5ba64c69ddd2cde45aef3577668",
+  "notes": "Unten sind Automix und Vorschläge getauscht: Automix links, Vorschläge rechts."
 }
