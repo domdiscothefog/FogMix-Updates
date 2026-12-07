@@ -1,6 +1,6 @@
 {
-  "version": "V0.31",
-  "file": "FogMix_Setup_V0.31.exe",
-  "sha256": "e43bdc166c597819ff78679b7e8cedf0c84e7fb9fc23217de0034092f1645be2",
-  "notes": "Neu: Einstieg. FogMix hört über das Rechner-Mikrofon mit, erkennt die letzten Titel aus deiner Bibliothek und schlägt passende Titel für deinen Einstieg vor. Alles läuft lokal."
+  "version": "V0.32",
+  "file": "FogMix_Setup_V0.32.exe",
+  "sha256": "a4e9551a9ed2cd27e1f68dd29ca194923e6568ea674f07c6f9ded91f0234fdfc",
+  "notes": "Neu: Licht-Knöpfe unter dem Mixer (MIDI-Noten an Sunlite, z. B. Strobe halten). Fehler behoben: Einstellungsfenster verrutschte nach dem Ausschalten einer Funktion."
 }
