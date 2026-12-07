@@ -1,6 +1,6 @@
 {
-  "version": "V0.56",
-  "file": "FogMix_Setup_V0.56.exe",
-  "sha256": "0f6fe1d500e176c9373d978e1e241906ae6b8e3e3de26ae5992689babbf17ce1",
-  "notes": "Sicherung, Musikfolge drucken, Automix lernt aus Bewertungen."
+  "version": "V0.57",
+  "file": "FogMix_Setup_V0.57.exe",
+  "sha256": "0fbbd3ae28ae6a58cfbe4410ef416d67d08b0b7bcc430c868457af97f919ad10",
+  "notes": "Update-Knopf repariert, Knöpfe zeigen beim Drücken eine Animation."
 }
