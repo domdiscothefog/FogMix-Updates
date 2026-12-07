@@ -1,6 +1,6 @@
 {
-  "version": "V0.50",
-  "file": "FogMix_Setup_V0.50.exe",
-  "sha256": "7fd9d43c5cd94502851d09a48e1b4dec33105662e1c32dea489868be595fc20d",
-  "notes": "Effekte mit Drehregler und AN-Knopf; Startzeit je Titel im Automix."
+  "version": "V0.51",
+  "file": "FogMix_Setup_V0.51.exe",
+  "sha256": "72cb96f79b1f02c10ab6317ff1487ba3b4d0bb2500e601a36fb6eb3f01ae495b",
+  "notes": "Systemanzeige oben: CPU, RAM, Audio-Last."
 }
