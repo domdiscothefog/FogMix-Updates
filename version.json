@@ -1,6 +1,6 @@
 {
-  "version": "V1.07",
-  "file": "FogMix_Setup_V1.07.exe",
-  "sha256": "18659fc4cc9eb9d7ab43761681dd9caf5a5aeafc79e68b1c8fa24f8e1cb525a6",
-  "notes": "Taktanzeige zaehlt einen Schlag spaeter, per Rechtsklick einstellbar."
+  "version": "V1.08",
+  "file": "FogMix_Setup_V1.08.exe",
+  "sha256": "3eb76861d846752517f87f641d502174be94256074ad29ea91dca4cbd5ff8cfa",
+  "notes": "Automix lernt eine Tempo-Grenze aus den Bewertungen."
 }
