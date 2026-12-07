@@ -1,6 +1,6 @@
 {
-  "version": "V1.05",
-  "file": "FogMix_Setup_V1.05.exe",
-  "sha256": "6f34698275b75fd73d919538b43d9bf49769ce7e6fce206517f7db1e0f246dfe",
-  "notes": "Taktanzeige und Puls gleichen die Ausgabeverzoegerung aus."
+  "version": "V1.06",
+  "file": "FogMix_Setup_V1.06.exe",
+  "sha256": "b6b1ea9b966db6a92485581b53d1d6a5f0c2b0aa7a9cf54b88e8ee299c82a39a",
+  "notes": "Dateien aus dem Explorer auf Deck oder Automix-Liste ziehen; Gruende der Uebergangsbewertung lesbar."
 }
