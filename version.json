@@ -1,6 +1,6 @@
 {
-  "version": "V1.08",
-  "file": "FogMix_Setup_V1.08.exe",
-  "sha256": "3eb76861d846752517f87f641d502174be94256074ad29ea91dca4cbd5ff8cfa",
-  "notes": "Automix lernt eine Tempo-Grenze aus den Bewertungen."
+  "version": "V1.09",
+  "file": "FogMix_Setup_V1.09.exe",
+  "sha256": "1e6d0ebd8a2635176bb04f906e67f5692c1a9c4ef9d436994469fcf87610bab9",
+  "notes": "Rechtsklick auf die Platte: Anzeige in Platte, oben und unten einstellbar."
 }
