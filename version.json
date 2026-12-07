@@ -1,6 +1,6 @@
 {
-  "version": "V0.92",
-  "file": "FogMix_Setup_V0.92.exe",
-  "sha256": "46eb421a22475720384f15c4cc10378dcc54b10ac7716d46f29bb588c51c6dfa",
-  "notes": "Ueberschriften Bewertung Uebergang und Bewertung Titel/Tanzflaeche."
+  "version": "V0.93",
+  "file": "FogMix_Setup_V0.93.exe",
+  "sha256": "d32b6dcef680fb775cad1c4b725d7eb4e0eec0f03ebc3515c1c1f606f344f72a",
+  "notes": "Pause von Hand wird vom Automix respektiert."
 }
