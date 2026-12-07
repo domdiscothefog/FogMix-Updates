@@ -1,6 +1,6 @@
 {
-  "version": "V0.97",
-  "file": "FogMix_Setup_V0.97.exe",
-  "sha256": "70bc2caaab99992649ca25bcd0d864642ee73d9013b2b18308da63b43d21168b",
-  "notes": "Automix schaltet sich am Listenende selbst aus."
+  "version": "V0.98",
+  "file": "FogMix_Setup_V0.98.exe",
+  "sha256": "511a882964e67407d7ef8f082cb5ce7716cae08bde251ffb0df4b3014a92c86e",
+  "notes": "Statuszeile ueber der Bibliothek springt nicht mehr."
 }
