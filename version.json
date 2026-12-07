@@ -1,6 +1,6 @@
 {
-  "version": "V0.62",
-  "file": "FogMix_Setup_V0.62.exe",
-  "sha256": "ebcef466fdbcb527f0c49f07d46b4f28a551da39f949216fc29460d7ec338d7b",
-  "notes": "Interpret und Titel werden besser aus Dateinamen getrennt, Reihenfolge wählbar."
+  "version": "V0.63",
+  "file": "FogMix_Setup_V0.63.exe",
+  "sha256": "e855c92f7c8b6c5c70325ac69fce129b327d0dddd713a1efd5f8eef3bf100165",
+  "notes": "Vorschläge sind sortierbar (Genre, Interpret, Tempo, Tonart und mehr)."
 }
