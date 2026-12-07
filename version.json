@@ -1,6 +1,6 @@
 {
-  "version": "V1.12",
-  "file": "FogMix_Setup_V1.12.exe",
-  "sha256": "4556f5d3106c485c3cdf9926bd8ac49f97553e03c83daeae2dabbdcafc8b37a6",
-  "notes": "Neun Visualizer-Bilder fuer das Ausgabefenster."
+  "version": "V1.13",
+  "file": "FogMix_Setup_V1.13.exe",
+  "sha256": "f897caaf5099e057ea30778e66e001f592467100b4604a8860305884e7d83a69",
+  "notes": "Freier Platz am Ende der Automix-Liste."
 }
