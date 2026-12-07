@@ -1,6 +1,6 @@
 {
-  "version": "V1.03",
-  "file": "FogMix_Setup_V1.03.exe",
-  "sha256": "917dbeb7acda3fa7b582fb572874a8775ada45261e683ddc612807d71f26eceb",
-  "notes": "Kein Seiten-Scrollbalken am rechten Rand mehr."
+  "version": "V1.04",
+  "file": "FogMix_Setup_V1.04.exe",
+  "sha256": "826e06d5c35de4676cc88fa63dfd3a567debc49f0098f23338873097f09b4459",
+  "notes": "Einzelne Titel ausblenden (Rechtsklick in der Bibliothek)."
 }
