@@ -1,6 +1,6 @@
 {
-  "version": "V0.90",
-  "file": "FogMix_Setup_V0.90.exe",
-  "sha256": "73543d0abd77e4946dc5c2b5204b623599a71076a5679327002d6fe71ccf0b7c",
-  "notes": "Analyse pausiert, solange Musik laeuft."
+  "version": "V0.91",
+  "file": "FogMix_Setup_V0.91.exe",
+  "sha256": "b8bf8875f8a4467b4441a8d7d140389f979e8689b41d58f9c26d5ba20329e415",
+  "notes": "Tastenkuerzel von Haus aus aus, genaueres Start-Protokoll."
 }
