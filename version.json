@@ -1,6 +1,6 @@
 {
-  "version": "V0.35",
-  "file": "FogMix_Setup_V0.35.exe",
-  "sha256": "ce0238b284dbff5603187e0c71c6cc73208ed54c81d4484b1591c90c7ec32e3e",
-  "notes": "Der Mixer wird mit dem Fenster breiter und verteilt die Drehregler großzügiger."
+  "version": "V0.36",
+  "file": "FogMix_Setup_V0.36.exe",
+  "sha256": "06e29ea3a64c471e7df293b6b0abe9d737dd9de91ee3f111f00912a167255eaa",
+  "notes": "FogMix startet maximiert (ganzer Bildschirm mit Titelleiste und Taskleiste). Echtes Vollbild mit dem Knopf ⛶ oder F11, im Vollbild beendet ✕."
 }
