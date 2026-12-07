@@ -1,6 +1,6 @@
 {
-  "version": "V0.81",
-  "file": "FogMix_Setup_V0.81.exe",
-  "sha256": "4a3f9542cfc5f0fa7e3e04724b384ba4650936aecfc6b32510d923948e7f6870",
-  "notes": "Musikordner erscheinen beim Einlesen sofort, Fehler werden genannt."
+  "version": "V0.82",
+  "file": "FogMix_Setup_V0.82.exe",
+  "sha256": "bbeaf556e5eeb0cca5305e8a0c929c0a5ce75ef78f6ba7775e66108bd71a97dc",
+  "notes": "Musikordner lassen sich mit dem Kreuz in der Ordnerliste wieder entfernen."
 }
