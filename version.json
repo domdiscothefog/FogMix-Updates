@@ -1,6 +1,6 @@
 {
-  "version": "V0.48",
-  "file": "FogMix_Setup_V0.48.exe",
-  "sha256": "07a50b4961a639881ed21866a2fe2c3e149506794b87f42b6cfdfec2f59e4fd7",
-  "notes": "Titelliste: Interpret vor Titel, Spaltenauswahl per Rechtsklick."
+  "version": "V0.49",
+  "file": "FogMix_Setup_V0.49.exe",
+  "sha256": "e7979b75329e0ba38e246c9eda27f9460328725c5aa497de15e4a49a5404655c",
+  "notes": "Mixer: Kanalzüge passen sich der Fensterhöhe an."
 }
