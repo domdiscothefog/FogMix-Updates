@@ -1,6 +1,6 @@
 {
-  "version": "V1.01",
-  "file": "FogMix_Setup_V1.01.exe",
-  "sha256": "02a80668f213675071ef1ea5577929255a6d415cf2ee21bcc0a5f97504d70e7b",
-  "notes": "FogMix laeuft ueber 127.0.0.1 (Ordner-Freigabe bleibt gemerkt), einmalige Datenuebernahme."
+  "version": "V1.02",
+  "file": "FogMix_Setup_V1.02.exe",
+  "sha256": "53a7536cdc2a95ecf0eb319b15c125b6b9dbfcc7dadd17e8839c99d4d709cbeb",
+  "notes": "Mixer in der Mitte: Kanalfader nicht mehr zusammengequetscht, Reglerreihen passen sich der Fensterhoehe an."
 }
