@@ -1,6 +1,6 @@
 {
-  "version": "V1.14",
-  "file": "FogMix_Setup_V1.14.exe",
-  "sha256": "fec25a49339569bdc35c2ccb5e3c4bd1cd256c0262e90ceb305c053d74265de1",
-  "notes": "Visuals einstellbar: Wechselzeit, Bilder, Farben, Empfindlichkeit."
+  "version": "V1.15",
+  "file": "FogMix_Setup_V1.15.exe",
+  "sha256": "c1c86dcb0ca1345a2082719e9fa713a843d8b046042bf832641b0e1add82e0fb",
+  "notes": "Jetzt mixen wartet auf den naechsten Titel statt die Musik anzuhalten."
 }
