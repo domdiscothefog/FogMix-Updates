@@ -1,6 +1,6 @@
 {
-  "version": "V0.89",
-  "file": "FogMix_Setup_V0.89.exe",
-  "sha256": "d7b3a546865e2a2a32ee1360f26f23f07c7965628023e2fc1f95918cc313c1ae",
-  "notes": "Analyse bleibt nicht mehr still stehen: Meldung bei fehlendem Zugriff, automatisches Weitermachen, Zeitgrenze je Datei."
+  "version": "V0.90",
+  "file": "FogMix_Setup_V0.90.exe",
+  "sha256": "73543d0abd77e4946dc5c2b5204b623599a71076a5679327002d6fe71ccf0b7c",
+  "notes": "Analyse pausiert, solange Musik laeuft."
 }
