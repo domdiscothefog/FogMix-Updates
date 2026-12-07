@@ -1,6 +1,6 @@
 {
-  "version": "V0.87",
-  "file": "FogMix_Setup_V0.87.exe",
-  "sha256": "862382c7df63b57b5a53d9c2867faba6b4f58cc64f9ba0dc2e78625619010272",
-  "notes": "Interpret und Titel werden auch ohne Bindestrich im Dateinamen erkannt."
+  "version": "V0.88",
+  "file": "FogMix_Setup_V0.88.exe",
+  "sha256": "815d1bbd3236a4fbd32c35e7a89bc99f7846d1a4d655ac68ef6f0de2e13cf799",
+  "notes": "Tastatur sperren, PIN fuer die Handy-Steuerung, Interpreten im Internet suchen."
 }
