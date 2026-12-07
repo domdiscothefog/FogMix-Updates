@@ -1,6 +1,6 @@
 {
-  "version": "V0.85",
-  "file": "FogMix_Setup_V0.85.exe",
-  "sha256": "c7143b6b394f82797358baa1894b234713a031b8e9cf378208501e884daaa569",
-  "notes": "Fernbedienung: Freigabe-Pruefung funktioniert auch auf deutschem Windows."
+  "version": "V0.86",
+  "file": "FogMix_Setup_V0.86.exe",
+  "sha256": "b2a09c921f4d1f253a58da45533de667da5384dfbd5870a4ca66d46039f84e46",
+  "notes": "Start-Protokoll unter Einstellungen, alte Handy-Befehle verfallen."
 }
