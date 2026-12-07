@@ -1,6 +1,6 @@
 {
-  "version": "V0.55",
-  "file": "FogMix_Setup_V0.55.exe",
-  "sha256": "4caf571685b8151a64a91c482a05ecfaa2962a6edf6572a9d74b3694de9af109",
-  "notes": "Komplette Bedienungsanleitung im Programm (F1)."
+  "version": "V0.56",
+  "file": "FogMix_Setup_V0.56.exe",
+  "sha256": "0f6fe1d500e176c9373d978e1e241906ae6b8e3e3de26ae5992689babbf17ce1",
+  "notes": "Sicherung, Musikfolge drucken, Automix lernt aus Bewertungen."
 }
