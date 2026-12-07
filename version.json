@@ -1,6 +1,6 @@
 {
-  "version": "V0.98",
-  "file": "FogMix_Setup_V0.98.exe",
-  "sha256": "511a882964e67407d7ef8f082cb5ce7716cae08bde251ffb0df4b3014a92c86e",
-  "notes": "Statuszeile ueber der Bibliothek springt nicht mehr."
+  "version": "V0.99",
+  "file": "FogMix_Setup_V0.99.exe",
+  "sha256": "ae8db6fb370c397d3aac9e5c10f7a3be61dfa721dd87b9189fa7e735a865ff06",
+  "notes": "Automix-Start spielt keinen alten Titel am Deck-Ende mehr."
 }
