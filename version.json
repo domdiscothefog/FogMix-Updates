@@ -1,6 +1,6 @@
 {
-  "version": "V0.96",
-  "file": "FogMix_Setup_V0.96.exe",
-  "sha256": "469be4e511381c1e3b9bb1d437e87ded99cf5d70527914398ab12d9ba9263245",
-  "notes": "Automix ueberblendet auch bei leerer Liste (Vorschlag wird vorgeladen)."
+  "version": "V0.97",
+  "file": "FogMix_Setup_V0.97.exe",
+  "sha256": "70bc2caaab99992649ca25bcd0d864642ee73d9013b2b18308da63b43d21168b",
+  "notes": "Automix schaltet sich am Listenende selbst aus."
 }
