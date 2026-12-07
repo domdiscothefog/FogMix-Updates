@@ -1,6 +1,6 @@
 {
-  "version": "V0.94",
-  "file": "FogMix_Setup_V0.94.exe",
-  "sha256": "f944b10efa6fb6bd8f5a7d36de65000be61e3a52e8c5f02dc16945c8817eb6b9",
-  "notes": "Uebergangsbewertung speichert und lernt Genre, Tempo, Tonart, Energie und Jahrzehnt."
+  "version": "V0.95",
+  "file": "FogMix_Setup_V0.95.exe",
+  "sha256": "4d65c80a8bb02d7f563926459b17181bad3783915e125734ce88fe34e7defc7b",
+  "notes": "Deezer-Playlist-Import: Link einfuegen, Titel werden mit der Bibliothek verglichen."
 }
