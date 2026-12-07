@@ -1,6 +1,6 @@
 {
-  "version": "V1.16",
-  "file": "FogMix_Setup_V1.16.exe",
-  "sha256": "b8f03b8d4d528a06a8d8732d55dc48c06693df5059a424b1b9435d3a1ac75e1d",
-  "notes": "Analyse stoppt sofort bei Musikstart und beginnt erst nach 8 s Ruhe."
+  "version": "V1.17",
+  "file": "FogMix_Setup_V1.17.exe",
+  "sha256": "b49432be8b468ad7ba95ff02d76b8b0783348ba43848a0be0246f0707f02e926",
+  "notes": "Interpret und Titel aus YouTube-Dateinamen richtig erkannt."
 }
