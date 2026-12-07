@@ -1,6 +1,6 @@
 {
-  "version": "V0.91",
-  "file": "FogMix_Setup_V0.91.exe",
-  "sha256": "b8bf8875f8a4467b4441a8d7d140389f979e8689b41d58f9c26d5ba20329e415",
-  "notes": "Tastenkuerzel von Haus aus aus, genaueres Start-Protokoll."
+  "version": "V0.92",
+  "file": "FogMix_Setup_V0.92.exe",
+  "sha256": "46eb421a22475720384f15c4cc10378dcc54b10ac7716d46f29bb588c51c6dfa",
+  "notes": "Ueberschriften Bewertung Uebergang und Bewertung Titel/Tanzflaeche."
 }
