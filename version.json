@@ -1,6 +1,6 @@
 {
-  "version": "V1.02",
-  "file": "FogMix_Setup_V1.02.exe",
-  "sha256": "53a7536cdc2a95ecf0eb319b15c125b6b9dbfcc7dadd17e8839c99d4d709cbeb",
-  "notes": "Mixer in der Mitte: Kanalfader nicht mehr zusammengequetscht, Reglerreihen passen sich der Fensterhoehe an."
+  "version": "V1.03",
+  "file": "FogMix_Setup_V1.03.exe",
+  "sha256": "917dbeb7acda3fa7b582fb572874a8775ada45261e683ddc612807d71f26eceb",
+  "notes": "Kein Seiten-Scrollbalken am rechten Rand mehr."
 }
