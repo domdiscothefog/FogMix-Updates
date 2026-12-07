@@ -1,6 +1,6 @@
 {
-  "version": "V0.83",
-  "file": "FogMix_Setup_V0.83.exe",
-  "sha256": "016eff40b4db44c9d6836219d89ac8736c6de481973beb30d74dd187dec176e5",
-  "notes": "Logo in der Taskleiste, Fenstertitel ohne Versionsnummer."
+  "version": "V0.84",
+  "file": "FogMix_Setup_V0.84.exe",
+  "sha256": "31ec0bd268b5fbd10a9cae9ecf831588ee6db53aefe18e9233d3b92656a62733",
+  "notes": "Bibliothek wird gespeichert, beim Start werden nur Aenderungen geprueft."
 }
