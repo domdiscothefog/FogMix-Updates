@@ -1,6 +1,6 @@
 {
-  "version": "V0.47",
-  "file": "FogMix_Setup_V0.47.exe",
-  "sha256": "59b1b14c0874576abb06bab65d5e8462663196e17c89349aabf76f5885631a40",
-  "notes": "Mix-Bewertung dauerhaft als Spalte rechts neben den Vorschlägen."
+  "version": "V0.48",
+  "file": "FogMix_Setup_V0.48.exe",
+  "sha256": "07a50b4961a639881ed21866a2fe2c3e149506794b87f42b6cfdfec2f59e4fd7",
+  "notes": "Titelliste: Interpret vor Titel, Spaltenauswahl per Rechtsklick."
 }
