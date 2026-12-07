@@ -1,6 +1,6 @@
 {
-  "version": "V0.63",
-  "file": "FogMix_Setup_V0.63.exe",
-  "sha256": "e855c92f7c8b6c5c70325ac69fce129b327d0dddd713a1efd5f8eef3bf100165",
-  "notes": "Vorschläge sind sortierbar (Genre, Interpret, Tempo, Tonart und mehr)."
+  "version": "V0.64",
+  "file": "FogMix_Setup_V0.64.exe",
+  "sha256": "e66b1fa21ebe6ecc19c2c174d14033f56d49f634bf2c49d17b6fdc78b7ffddda",
+  "notes": "Neues Klang-Fenster mit Pegelanzeigen und Wellenformen."
 }
