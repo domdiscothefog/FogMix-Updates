@@ -1,6 +1,6 @@
 {
-  "version": "V0.58",
-  "file": "FogMix_Setup_V0.58.exe",
-  "sha256": "fe48747132c3e7cb9ea3d72d94f47026b1514cfc9370dbccd6011860c2c86e55",
-  "notes": "Das Update-Fenster erscheint beim Start von selbst, wenn es eine neue Version gibt."
+  "version": "V0.59",
+  "file": "FogMix_Setup_V0.59.exe",
+  "sha256": "579d85ee0413f3e677df17368ee41fb465621e463b1b40318a98a104a81deafd",
+  "notes": "Mischpult mit Höhen, Mitten und Tiefen zusätzlich zu den Stem-Reglern."
 }
