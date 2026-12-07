@@ -1,6 +1,6 @@
 {
-  "version": "V0.86",
-  "file": "FogMix_Setup_V0.86.exe",
-  "sha256": "b2a09c921f4d1f253a58da45533de667da5384dfbd5870a4ca66d46039f84e46",
-  "notes": "Start-Protokoll unter Einstellungen, alte Handy-Befehle verfallen."
+  "version": "V0.87",
+  "file": "FogMix_Setup_V0.87.exe",
+  "sha256": "862382c7df63b57b5a53d9c2867faba6b4f58cc64f9ba0dc2e78625619010272",
+  "notes": "Interpret und Titel werden auch ohne Bindestrich im Dateinamen erkannt."
 }
