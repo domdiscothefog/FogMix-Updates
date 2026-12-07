@@ -1,6 +1,6 @@
 {
-  "version": "V1.18",
-  "file": "FogMix_Setup_V1.18.exe",
-  "sha256": "294f1f125e1e2702caaee52294c86cb491a1743717bf3fbc4778c5b116425a35",
-  "notes": "Video und Visuals in den Einstellungen, Wechsel nach Klang, Logo-Position, Technik-Angabe aus der Ausgabe."
+  "version": "V1.19",
+  "file": "FogMix_Setup_V1.19.exe",
+  "sha256": "a7577d9a7c5ae415042521ca2af80b753d0b11c236a36a08a6e149831568d78c",
+  "notes": "FogMix-Logo im Ausgabefenster."
 }
