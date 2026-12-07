@@ -1,6 +1,6 @@
 {
-  "version": "V0.49",
-  "file": "FogMix_Setup_V0.49.exe",
-  "sha256": "e7979b75329e0ba38e246c9eda27f9460328725c5aa497de15e4a49a5404655c",
-  "notes": "Mixer: Kanalzüge passen sich der Fensterhöhe an."
+  "version": "V0.50",
+  "file": "FogMix_Setup_V0.50.exe",
+  "sha256": "7fd9d43c5cd94502851d09a48e1b4dec33105662e1c32dea489868be595fc20d",
+  "notes": "Effekte mit Drehregler und AN-Knopf; Startzeit je Titel im Automix."
 }
