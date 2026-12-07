@@ -1,6 +1,6 @@
 {
-  "version": "V0.40",
-  "file": "FogMix_Setup_V0.40.exe",
-  "sha256": "c9d24250d1c9d013135fbb2ba63a3a6f6d47f5ba64c69ddd2cde45aef3577668",
-  "notes": "Unten sind Automix und Vorschläge getauscht: Automix links, Vorschläge rechts."
+  "version": "V0.41",
+  "file": "FogMix_Setup_V0.41.exe",
+  "sha256": "443de47e3217abe6e56fc2ee1819eba5641cc8101ec4e307aa8f220b43f48de1",
+  "notes": "Neu: Spielverlauf. Alle gespielten Titel mit Datum und Uhrzeit, nach Abenden geordnet, mit Suche, CSV und Textdatei."
 }
