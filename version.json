@@ -1,6 +1,6 @@
 {
-  "version": "V0.46",
-  "file": "FogMix_Setup_V0.46.exe",
-  "sha256": "a7c3ca14958e703d2f5c579466899567040ee6139a0e94222619ba424bdb7220",
-  "notes": "Pads etwas kleiner, Reiter und Effekt-Slots größer."
+  "version": "V0.47",
+  "file": "FogMix_Setup_V0.47.exe",
+  "sha256": "59b1b14c0874576abb06bab65d5e8462663196e17c89349aabf76f5885631a40",
+  "notes": "Mix-Bewertung dauerhaft als Spalte rechts neben den Vorschlägen."
 }
