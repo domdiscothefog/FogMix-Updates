@@ -1,6 +1,6 @@
 {
-  "version": "V0.64",
-  "file": "FogMix_Setup_V0.64.exe",
-  "sha256": "e66b1fa21ebe6ecc19c2c174d14033f56d49f634bf2c49d17b6fdc78b7ffddda",
-  "notes": "Neues Klang-Fenster mit Pegelanzeigen und Wellenformen."
+  "version": "V0.65",
+  "file": "FogMix_Setup_V0.65.exe",
+  "sha256": "7afc8965666b773eaf6a8c5cfb85afb2229921378bdec35481a50494eb83f52c",
+  "notes": "Cue-Punkte genau setzen und fein verschieben (Rechtsklick auf das Pad)."
 }
