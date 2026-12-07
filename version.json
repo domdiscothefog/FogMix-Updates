@@ -1,6 +1,6 @@
 {
-  "version": "V1.00",
-  "file": "FogMix_Setup_V1.00.exe",
-  "sha256": "3be4409d0f083082ccb8f29bd3a57ef71d8db37f015de165ee006f340b1df0fe",
-  "notes": "Installationsassistent bleibt nicht mehr haengen."
+  "version": "V1.01",
+  "file": "FogMix_Setup_V1.01.exe",
+  "sha256": "02a80668f213675071ef1ea5577929255a6d415cf2ee21bcc0a5f97504d70e7b",
+  "notes": "FogMix laeuft ueber 127.0.0.1 (Ordner-Freigabe bleibt gemerkt), einmalige Datenuebernahme."
 }
