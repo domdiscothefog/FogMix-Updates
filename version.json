@@ -1,6 +1,6 @@
 {
-  "version": "V0.71",
-  "file": "FogMix_Setup_V0.71.exe",
-  "sha256": "bf855bbd59b2b4f4a749cc85c04cc3cbcdbaf0635d51b8fd7dceeef7095f5be0",
-  "notes": "Titelbewertung (Sterne) steht jetzt in der Leiste rechts neben Voll, Ging so und Flop."
+  "version": "V0.72",
+  "file": "FogMix_Setup_V0.72.exe",
+  "sha256": "eb31dc413227a16b4a58cf3c63b2507977070a2a3e0e700bbaa5e26a1947f3d2",
+  "notes": "Voll, Ging so, Flop und Sterne stehen jetzt unten rechts im Feld Tanzfläche."
 }
