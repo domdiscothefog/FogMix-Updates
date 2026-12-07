@@ -1,6 +1,6 @@
 {
-  "version": "V0.43",
-  "file": "FogMix_Setup_V0.43.exe",
-  "sha256": "9170756ea74d05f8458ae55d06e2e715a868cfea295a8ae52c30c42504810764",
-  "notes": "Neu: Pro-Ansicht mit Layout-Umschalter, drei Effekt-Slots, Stems-Pads, Stem-Reglern und Loop-Zeile."
+  "version": "V0.44",
+  "file": "FogMix_Setup_V0.44.exe",
+  "sha256": "c8d41d669ebc3644dbf7e4c2be7f7f1160eea6368c718ea9ed57f2fc6101efe2",
+  "notes": "Fehler behoben: Fenster Letzte Sitzung fortsetzen ließ sich nicht schließen."
 }
