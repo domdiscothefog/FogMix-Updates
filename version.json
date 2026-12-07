@@ -1,6 +1,6 @@
 {
-  "version": "V1.15",
-  "file": "FogMix_Setup_V1.15.exe",
-  "sha256": "c1c86dcb0ca1345a2082719e9fa713a843d8b046042bf832641b0e1add82e0fb",
-  "notes": "Jetzt mixen wartet auf den naechsten Titel statt die Musik anzuhalten."
+  "version": "V1.16",
+  "file": "FogMix_Setup_V1.16.exe",
+  "sha256": "b8f03b8d4d528a06a8d8732d55dc48c06693df5059a424b1b9435d3a1ac75e1d",
+  "notes": "Analyse stoppt sofort bei Musikstart und beginnt erst nach 8 s Ruhe."
 }
