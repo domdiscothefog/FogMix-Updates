@@ -1,6 +1,6 @@
 {
-  "version": "V0.41",
-  "file": "FogMix_Setup_V0.41.exe",
-  "sha256": "443de47e3217abe6e56fc2ee1819eba5641cc8101ec4e307aa8f220b43f48de1",
-  "notes": "Neu: Spielverlauf. Alle gespielten Titel mit Datum und Uhrzeit, nach Abenden geordnet, mit Suche, CSV und Textdatei."
+  "version": "V0.42",
+  "file": "FogMix_Setup_V0.42.exe",
+  "sha256": "70a7e6da8cd84914bb98094866b59c66052662ed568c98a517f74e781fe54741",
+  "notes": "Fehler behoben: Wellenform und Fortschrittsbalken fehlten, wenn ein Titel während der Analyse aufs Deck gezogen wurde."
 }
