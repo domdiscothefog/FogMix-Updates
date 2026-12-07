@@ -1,6 +1,6 @@
 {
-  "version": "V0.88",
-  "file": "FogMix_Setup_V0.88.exe",
-  "sha256": "815d1bbd3236a4fbd32c35e7a89bc99f7846d1a4d655ac68ef6f0de2e13cf799",
-  "notes": "Tastatur sperren, PIN fuer die Handy-Steuerung, Interpreten im Internet suchen."
+  "version": "V0.89",
+  "file": "FogMix_Setup_V0.89.exe",
+  "sha256": "d7b3a546865e2a2a32ee1360f26f23f07c7965628023e2fc1f95918cc313c1ae",
+  "notes": "Analyse bleibt nicht mehr still stehen: Meldung bei fehlendem Zugriff, automatisches Weitermachen, Zeitgrenze je Datei."
 }
