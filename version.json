@@ -1,6 +1,6 @@
 {
-  "version": "V0.68",
-  "file": "FogMix_Setup_V0.68.exe",
-  "sha256": "b9406d3e526077987cff714a613449e9f3d4d95b8c8c7fedf0310df94c7ecac2",
-  "notes": "Titelbewertung neben dem Mischpult, Mix-Bewertung wieder unten rechts."
+  "version": "V0.69",
+  "file": "FogMix_Setup_V0.69.exe",
+  "sha256": "38f9d7085fcdf10ea345c73a8d675be631daa9526ee6caf12e58ff593fb5ffcc",
+  "notes": "Passend sortieren und Leeren stehen oben neben Jetzt mixen."
 }
