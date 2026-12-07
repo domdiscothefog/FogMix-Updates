@@ -1,6 +1,6 @@
 {
-  "version": "V0.78",
-  "file": "FogMix_Setup_V0.78.exe",
-  "sha256": "e4d202bc1b1ef47af61ef375158b87cd81196c8594dad4b8f1f9e9973962e997",
-  "notes": "Kreuz zum Löschen im Suchfeld der Bibliothek."
+  "version": "V0.79",
+  "file": "FogMix_Setup_V0.79.exe",
+  "sha256": "0098333b10282753fe334b0a5906e8acc8c24428187261db41cf249f0418abcb",
+  "notes": "Mix-Bewertung: Überschrift Übergang statt Titelnamen."
 }
