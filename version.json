@@ -1,6 +1,6 @@
 {
-  "version": "V0.93",
-  "file": "FogMix_Setup_V0.93.exe",
-  "sha256": "d32b6dcef680fb775cad1c4b725d7eb4e0eec0f03ebc3515c1c1f606f344f72a",
-  "notes": "Pause von Hand wird vom Automix respektiert."
+  "version": "V0.94",
+  "file": "FogMix_Setup_V0.94.exe",
+  "sha256": "f944b10efa6fb6bd8f5a7d36de65000be61e3a52e8c5f02dc16945c8817eb6b9",
+  "notes": "Uebergangsbewertung speichert und lernt Genre, Tempo, Tonart, Energie und Jahrzehnt."
 }
