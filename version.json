@@ -1,6 +1,6 @@
 {
-  "version": "V1.17",
-  "file": "FogMix_Setup_V1.17.exe",
-  "sha256": "b49432be8b468ad7ba95ff02d76b8b0783348ba43848a0be0246f0707f02e926",
-  "notes": "Interpret und Titel aus YouTube-Dateinamen richtig erkannt."
+  "version": "V1.18",
+  "file": "FogMix_Setup_V1.18.exe",
+  "sha256": "294f1f125e1e2702caaee52294c86cb491a1743717bf3fbc4778c5b116425a35",
+  "notes": "Video und Visuals in den Einstellungen, Wechsel nach Klang, Logo-Position, Technik-Angabe aus der Ausgabe."
 }
