@@ -1,6 +1,6 @@
 {
-  "version": "V0.38",
-  "file": "FogMix_Setup_V0.38.exe",
-  "sha256": "43df32a2b562c76a0116cccf35bc94fa7f31f2ad8640df67f46d7627d01bd4f1",
-  "notes": "Automix wählt in Dynamisch keinen Harten Schnitt mehr. Statuszeile oben ist ausgeschrieben."
+  "version": "V0.39",
+  "file": "FogMix_Setup_V0.39.exe",
+  "sha256": "a228278ab443b9ce97c08d9ade913582d8d7a98b8ea8e465c433c470e85b7a5e",
+  "notes": "Neu: Mix-Bewertung. Nach jedem Übergang bewertest du den Mix (Gut, Ging so, Schlecht, mit Gründen). Die Mix-Auswertung zeigt später, was funktioniert."
 }
