@@ -1,6 +1,6 @@
 {
-  "version": "V0.99",
-  "file": "FogMix_Setup_V0.99.exe",
-  "sha256": "ae8db6fb370c397d3aac9e5c10f7a3be61dfa721dd87b9189fa7e735a865ff06",
-  "notes": "Automix-Start spielt keinen alten Titel am Deck-Ende mehr."
+  "version": "V1.00",
+  "file": "FogMix_Setup_V1.00.exe",
+  "sha256": "3be4409d0f083082ccb8f29bd3a57ef71d8db37f015de165ee006f340b1df0fe",
+  "notes": "Installationsassistent bleibt nicht mehr haengen."
 }
