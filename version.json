@@ -1,6 +1,6 @@
 {
-  "version": "V0.79",
-  "file": "FogMix_Setup_V0.79.exe",
-  "sha256": "0098333b10282753fe334b0a5906e8acc8c24428187261db41cf249f0418abcb",
-  "notes": "Mix-Bewertung: Überschrift Übergang statt Titelnamen."
+  "version": "V0.80",
+  "file": "FogMix_Setup_V0.80.exe",
+  "sha256": "85781b3571cfc96c571415bb317eee2a820cc118bdaaee6b199d5471d4503b20",
+  "notes": "Größerer Audio-Puffer, damit die Musik nicht stockt."
 }
