@@ -1,6 +1,6 @@
 {
-  "version": "V0.70",
-  "file": "FogMix_Setup_V0.70.exe",
-  "sha256": "e74ccc9502f3db41ec3e774abcf12dbbaad0db874a41cb398a39d4b50167dd57",
-  "notes": "Mix-Bewertung passt ohne Scrollbalken in ihre Spalte."
+  "version": "V0.71",
+  "file": "FogMix_Setup_V0.71.exe",
+  "sha256": "bf855bbd59b2b4f4a749cc85c04cc3cbcdbaf0635d51b8fd7dceeef7095f5be0",
+  "notes": "Titelbewertung (Sterne) steht jetzt in der Leiste rechts neben Voll, Ging so und Flop."
 }
