@@ -1,6 +1,6 @@
 {
-  "version": "V1.10",
-  "file": "FogMix_Setup_V1.10.exe",
-  "sha256": "5e4a1df0aef0becb95e62759845e6098a6641163af7996af0ee51f2d5e819c40",
-  "notes": "Gemeinsames Lernen ueber einen gemeinsamen Ordner (NAS)."
+  "version": "V1.11",
+  "file": "FogMix_Setup_V1.11.exe",
+  "sha256": "2d2e48ca5d52061c773889a755fe20a89631e938ee5d554849cd3ea1a49389a3",
+  "notes": "Gemeinsam lernen per Haken, anonymisiert, fester NAS-Ordner."
 }
