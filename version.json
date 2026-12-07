@@ -1,6 +1,6 @@
 {
-  "version": "V0.82",
-  "file": "FogMix_Setup_V0.82.exe",
-  "sha256": "bbeaf556e5eeb0cca5305e8a0c929c0a5ce75ef78f6ba7775e66108bd71a97dc",
-  "notes": "Musikordner lassen sich mit dem Kreuz in der Ordnerliste wieder entfernen."
+  "version": "V0.83",
+  "file": "FogMix_Setup_V0.83.exe",
+  "sha256": "016eff40b4db44c9d6836219d89ac8736c6de481973beb30d74dd187dec176e5",
+  "notes": "Logo in der Taskleiste, Fenstertitel ohne Versionsnummer."
 }
