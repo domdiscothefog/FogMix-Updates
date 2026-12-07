@@ -1,6 +1,6 @@
 {
-  "version": "V0.61",
-  "file": "FogMix_Setup_V0.61.exe",
-  "sha256": "591cab71efb210c72b9a5e66f9cfcf7e6a2e0f3166bc3e462de551a681e74b49",
-  "notes": "Automix-Liste: Startzeit auf der Titelzeile."
+  "version": "V0.62",
+  "file": "FogMix_Setup_V0.62.exe",
+  "sha256": "ebcef466fdbcb527f0c49f07d46b4f28a551da39f949216fc29460d7ec338d7b",
+  "notes": "Interpret und Titel werden besser aus Dateinamen getrennt, Reihenfolge wählbar."
 }
