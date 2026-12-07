@@ -1,6 +1,6 @@
 {
-  "version": "V0.76",
-  "file": "FogMix_Setup_V0.76.exe",
-  "sha256": "448869765b9ba656d4a0fa2fb7aa585f90cdc80a0ae2e9ac624af127f0bf8079",
-  "notes": "Sitzung fortsetzen liest die Musikordner selbst ein."
+  "version": "V0.77",
+  "file": "FogMix_Setup_V0.77.exe",
+  "sha256": "4b2f4126e7534f1b97ecb8dfe786cf183d4ec50bb3310b853e515b7e60666f0d",
+  "notes": "Uhrzeit in der Automix-Liste auch bei stehender Musik."
 }
