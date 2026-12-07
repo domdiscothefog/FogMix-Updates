@@ -1,6 +1,6 @@
 {
-  "version": "V0.51",
-  "file": "FogMix_Setup_V0.51.exe",
-  "sha256": "72cb96f79b1f02c10ab6317ff1487ba3b4d0bb2500e601a36fb6eb3f01ae495b",
-  "notes": "Systemanzeige oben: CPU, RAM, Audio-Last."
+  "version": "V0.52",
+  "file": "FogMix_Setup_V0.52.exe",
+  "sha256": "436c5231aa55080e812af58a0da1453cd3c505d980c05eee01bc5114e697d170",
+  "notes": "Fensterbreiten der unteren Reihe verstellbar."
 }
