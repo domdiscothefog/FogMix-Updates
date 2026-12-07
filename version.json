@@ -1,6 +1,6 @@
 {
-  "version": "V0.37",
-  "file": "FogMix_Setup_V0.37.exe",
-  "sha256": "d4fcfeeffd352d04713e1fd89bdaf4916c4431b0dbbba4b4a9a30092785ff669",
-  "notes": "Fehler behoben: Die Anzeige über dem Crossfader verschob im Live-Zustand die Regler im Mixer."
+  "version": "V0.38",
+  "file": "FogMix_Setup_V0.38.exe",
+  "sha256": "43df32a2b562c76a0116cccf35bc94fa7f31f2ad8640df67f46d7627d01bd4f1",
+  "notes": "Automix wählt in Dynamisch keinen Harten Schnitt mehr. Statuszeile oben ist ausgeschrieben."
 }
