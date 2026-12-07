@@ -1,6 +1,6 @@
 {
-  "version": "V0.74",
-  "file": "FogMix_Setup_V0.74.exe",
-  "sha256": "73f5b5bc9f11a9679ba8f96e336a0d2fb5139d04b854aab26b8d04c4fe95fda4",
-  "notes": "Breiten der unteren Fenster verrutschen nicht mehr."
+  "version": "V0.75",
+  "file": "FogMix_Setup_V0.75.exe",
+  "sha256": "56e3f0a3141b1248813bc2afbd48d87c965b7ee5149833da507811d61eaf62a5",
+  "notes": "Fernbedienung: Windows-Freigabe per Knopf, passende Adresse zuerst."
 }
