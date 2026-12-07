@@ -1,6 +1,6 @@
 {
-  "version": "V0.65",
-  "file": "FogMix_Setup_V0.65.exe",
-  "sha256": "7afc8965666b773eaf6a8c5cfb85afb2229921378bdec35481a50494eb83f52c",
-  "notes": "Cue-Punkte genau setzen und fein verschieben (Rechtsklick auf das Pad)."
+  "version": "V0.66",
+  "file": "FogMix_Setup_V0.66.exe",
+  "sha256": "c918416f05ee0d6619fc98bc16a29a2f95ace0c7a0ce5d712c03f9555aad38f5",
+  "notes": "Spaltenbreite in der Bibliothek verstellbar."
 }
