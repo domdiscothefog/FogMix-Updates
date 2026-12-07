@@ -1,6 +1,6 @@
 {
-  "version": "V0.84",
-  "file": "FogMix_Setup_V0.84.exe",
-  "sha256": "31ec0bd268b5fbd10a9cae9ecf831588ee6db53aefe18e9233d3b92656a62733",
-  "notes": "Bibliothek wird gespeichert, beim Start werden nur Aenderungen geprueft."
+  "version": "V0.85",
+  "file": "FogMix_Setup_V0.85.exe",
+  "sha256": "c7143b6b394f82797358baa1894b234713a031b8e9cf378208501e884daaa569",
+  "notes": "Fernbedienung: Freigabe-Pruefung funktioniert auch auf deutschem Windows."
 }
