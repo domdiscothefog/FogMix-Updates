@@ -1,6 +1,6 @@
 {
-  "version": "V1.19",
-  "file": "FogMix_Setup_V1.19.exe",
-  "sha256": "a7577d9a7c5ae415042521ca2af80b753d0b11c236a36a08a6e149831568d78c",
-  "notes": "FogMix-Logo im Ausgabefenster."
+  "version": "V1.20",
+  "file": "FogMix_Setup_V1.20.exe",
+  "sha256": "599f9c866f374f4072640a9a5a956e3c073c02b9e6266074ad14e65e92b1a196",
+  "notes": "Platte mit Video zeigt alle angehakten Angaben."
 }
