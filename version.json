@@ -1,6 +1,6 @@
 {
-  "version": "V0.42",
-  "file": "FogMix_Setup_V0.42.exe",
-  "sha256": "70a7e6da8cd84914bb98094866b59c66052662ed568c98a517f74e781fe54741",
-  "notes": "Fehler behoben: Wellenform und Fortschrittsbalken fehlten, wenn ein Titel während der Analyse aufs Deck gezogen wurde."
+  "version": "V0.43",
+  "file": "FogMix_Setup_V0.43.exe",
+  "sha256": "9170756ea74d05f8458ae55d06e2e715a868cfea295a8ae52c30c42504810764",
+  "notes": "Neu: Pro-Ansicht mit Layout-Umschalter, drei Effekt-Slots, Stems-Pads, Stem-Reglern und Loop-Zeile."
 }
