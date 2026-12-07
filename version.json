@@ -1,6 +1,6 @@
 {
-  "version": "V0.45",
-  "file": "FogMix_Setup_V0.45.exe",
-  "sha256": "45c2318cf12ca4cbd443dd3b1f9f027329f36ac2c0056b8271c5d10d956e39d0",
-  "notes": "Deck-Aufteilung: Pads, Effekt-Slots und Platte nutzen den freien Platz."
+  "version": "V0.46",
+  "file": "FogMix_Setup_V0.46.exe",
+  "sha256": "a7c3ca14958e703d2f5c579466899567040ee6139a0e94222619ba424bdb7220",
+  "notes": "Pads etwas kleiner, Reiter und Effekt-Slots größer."
 }
