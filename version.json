@@ -1,6 +1,6 @@
 {
-  "version": "V0.73",
-  "file": "FogMix_Setup_V0.73.exe",
-  "sha256": "27b05a06a1e3cc2e2764b492dde03cc18e639837b5f0a430ea3c6358621fbe5d",
-  "notes": "Mix-Bewertung: Knöpfe untereinander, ausgewählte Gründe wieder lesbar."
+  "version": "V0.74",
+  "file": "FogMix_Setup_V0.74.exe",
+  "sha256": "73f5b5bc9f11a9679ba8f96e336a0d2fb5139d04b854aab26b8d04c4fe95fda4",
+  "notes": "Breiten der unteren Fenster verrutschen nicht mehr."
 }
