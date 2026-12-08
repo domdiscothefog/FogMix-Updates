@@ -1,6 +1,6 @@
 {
-  "version": "V1.23",
-  "file": "FogMix_Setup_V1.23.exe",
-  "sha256": "aa435aa28c0781aea71f644677e7fcc0b73c0933488db34f0e92450b4c07aaca",
-  "notes": "Automix startet nicht mehr ohne Bedienung."
+  "version": "V1.24",
+  "file": "FogMix_Setup_V1.24.exe",
+  "sha256": "faa0b644278e256d5f75223ed5b5032e466d10f3d7e42dd87ecebd1d587573bb",
+  "notes": "Fenster Letzte Sitzung fortsetzen gr\u00f6\u00dfer, mit Automix-Hinweis."
 }
