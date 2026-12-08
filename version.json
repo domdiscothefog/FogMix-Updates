@@ -1,6 +1,6 @@
 {
-  "version": "V1.29",
-  "file": "FogMix_Setup_V1.29.exe",
-  "sha256": "b22d7845587d22454997491b79f18e8a1c9ac4199774c1b65b841bc0c2d77aaf",
-  "notes": "Nur Visuals, Vorschaufenster, Video folgt spielendem Deck."
+  "version": "V1.30",
+  "file": "FogMix_Setup_V1.30.exe",
+  "sha256": "32f2c32d3f7066a4530fa123fd3795fcc926e570d8908824318403519552a975",
+  "notes": "Videos laufen ruhiger."
 }
