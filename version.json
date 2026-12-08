@@ -1,6 +1,6 @@
 {
-  "version": "V1.30",
-  "file": "FogMix_Setup_V1.30.exe",
-  "sha256": "32f2c32d3f7066a4530fa123fd3795fcc926e570d8908824318403519552a975",
-  "notes": "Videos laufen ruhiger."
+  "version": "V1.31",
+  "file": "FogMix_Setup_V1.31.exe",
+  "sha256": "8588fa7e473a03d44465bbd6193cdcf73a3c0ed6259c31e640a1cecbe5c40ae2",
+  "notes": "Nur Visuals entschl\u00fcsselt kein Video."
 }
