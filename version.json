@@ -1,6 +1,6 @@
 {
-  "version": "V1.28",
-  "file": "FogMix_Setup_V1.28.exe",
-  "sha256": "a7867743fcedd5cd6450a12a793b13e6e90553be910f48864fb7a11a0e1a9fc2",
-  "notes": "Visual-Wechsel nach Klang dynamischer."
+  "version": "V1.29",
+  "file": "FogMix_Setup_V1.29.exe",
+  "sha256": "b22d7845587d22454997491b79f18e8a1c9ac4199774c1b65b841bc0c2d77aaf",
+  "notes": "Nur Visuals, Vorschaufenster, Video folgt spielendem Deck."
 }
