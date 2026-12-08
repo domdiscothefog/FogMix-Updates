@@ -1,6 +1,6 @@
 {
-  "version": "V1.24",
-  "file": "FogMix_Setup_V1.24.exe",
-  "sha256": "faa0b644278e256d5f75223ed5b5032e466d10f3d7e42dd87ecebd1d587573bb",
-  "notes": "Fenster Letzte Sitzung fortsetzen gr\u00f6\u00dfer, mit Automix-Hinweis."
+  "version": "V1.25",
+  "file": "FogMix_Setup_V1.25.exe",
+  "sha256": "5e564cb17ba0e8fb6c957da955c94a0cda68e4777eb1d25ed933d3dfe3fd583e",
+  "notes": "Sitzung auch ohne Automix fortsetzen."
 }
