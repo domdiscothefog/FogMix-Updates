@@ -1,6 +1,6 @@
 {
-  "version": "V1.27",
-  "file": "FogMix_Setup_V1.27.exe",
-  "sha256": "ae6e21b4d2113b3f04754692da827c45c8789077b62eb0e4e237a82348c7d381",
-  "notes": "Visual-Vorschau auch ohne Musik."
+  "version": "V1.28",
+  "file": "FogMix_Setup_V1.28.exe",
+  "sha256": "a7867743fcedd5cd6450a12a793b13e6e90553be910f48864fb7a11a0e1a9fc2",
+  "notes": "Visual-Wechsel nach Klang dynamischer."
 }
