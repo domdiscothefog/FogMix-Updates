@@ -1,6 +1,6 @@
 {
-  "version": "V1.20",
-  "file": "FogMix_Setup_V1.20.exe",
-  "sha256": "599f9c866f374f4072640a9a5a956e3c073c02b9e6266074ad14e65e92b1a196",
-  "notes": "Platte mit Video zeigt alle angehakten Angaben."
+  "version": "V1.21",
+  "file": "FogMix_Setup_V1.21.exe",
+  "sha256": "0a91a159cacaab74064f713845f7766071e74732adf448230d072a556d353525",
+  "notes": "Titelliste l\u00e4dt beim Scrollen nach."
 }
