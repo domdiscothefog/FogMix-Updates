@@ -1,6 +1,6 @@
 {
-  "version": "V1.33",
-  "file": "FogMix_Setup_V1.33.exe",
-  "sha256": "b13df3e8e1fdd8abaf9830ec4bae1acca84e7ca86c3407e7b458b337a6a7176e",
-  "notes": "Zu schwere Videos automatisch durch Visuals ersetzen, Statuszeile."
+  "version": "V1.34",
+  "file": "FogMix_Setup_V1.34.exe",
+  "sha256": "e36007631e5db28b5eb6056c260201844419a10914d178f7c85003d20ffbfa46",
+  "notes": "Update-R\u00fcckfall: Setup direkt laden, wenn der Dienst nicht antwortet."
 }
