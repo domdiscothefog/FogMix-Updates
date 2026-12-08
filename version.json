@@ -1,6 +1,6 @@
 {
-  "version": "V1.22",
-  "file": "FogMix_Setup_V1.22.exe",
-  "sha256": "2a4d8aee12b3ebf8031572241bad56da3e71f745a57feac99ebd70bae4a8ef93",
-  "notes": "Einstellungsfenster passt wieder."
+  "version": "V1.23",
+  "file": "FogMix_Setup_V1.23.exe",
+  "sha256": "aa435aa28c0781aea71f644677e7fcc0b73c0933488db34f0e92450b4c07aaca",
+  "notes": "Automix startet nicht mehr ohne Bedienung."
 }
