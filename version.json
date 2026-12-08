@@ -1,6 +1,6 @@
 {
-  "version": "V1.32",
-  "file": "FogMix_Setup_V1.32.exe",
-  "sha256": "193249886189d7462ed39263e64b2ee8b5c58310112ba3e956e2ed4ce41eccb0",
-  "notes": "Gemeinsam lernen zeigt den genauen Grund und hat Jetzt pr\u00fcfen."
+  "version": "V1.33",
+  "file": "FogMix_Setup_V1.33.exe",
+  "sha256": "b13df3e8e1fdd8abaf9830ec4bae1acca84e7ca86c3407e7b458b337a6a7176e",
+  "notes": "Zu schwere Videos automatisch durch Visuals ersetzen, Statuszeile."
 }
