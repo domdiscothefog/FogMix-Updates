@@ -1,6 +1,6 @@
 {
-  "version": "V1.26",
-  "file": "FogMix_Setup_V1.26.exe",
-  "sha256": "7cb35615324cdbc700c6e62bef2058e94ae438d937bb789a7d98990e78027cec",
-  "notes": "Mixer-Regler im Kanalrahmen."
+  "version": "V1.27",
+  "file": "FogMix_Setup_V1.27.exe",
+  "sha256": "ae6e21b4d2113b3f04754692da827c45c8789077b62eb0e4e237a82348c7d381",
+  "notes": "Visual-Vorschau auch ohne Musik."
 }
