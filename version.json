@@ -1,6 +1,6 @@
 {
-  "version": "V1.55",
-  "file": "FogMix_Setup_V1.55.exe",
-  "sha256": "d75d7d6a14ee49da0a239fc27acc42178cfcfc1c43a26737ffecf59152bcab22",
-  "notes": "Countdown-Ring"
+  "version": "V1.56",
+  "file": "FogMix_Setup_V1.56.exe",
+  "sha256": "ab5b95b19a0bee74733efca606117a6ed6f6f69171b1c7acb989cc76d91f8b08",
+  "notes": "MIDI-Zuordnungen verwalten"
 }
