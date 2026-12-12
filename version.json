@@ -1,6 +1,6 @@
 {
-  "version": "V1.41",
-  "file": "FogMix_Setup_V1.41.exe",
-  "sha256": "e2816423cd1afea5e31da2d486d6bbe80455610a37d5e8fef4488611999e063c",
-  "notes": "Klang-Voreinstellungen mit Lautheitsausgleich"
+  "version": "V1.42",
+  "file": "FogMix_Setup_V1.42.exe",
+  "sha256": "73f93cbd5bca7b936953d35e2861f1a0576d3cd7d31699a573c0e08c0320896a",
+  "notes": "Quick Mix nach Songstruktur, automatische Cues"
 }
