@@ -1,6 +1,6 @@
 {
-  "version": "V1.45",
-  "file": "FogMix_Setup_V1.45.exe",
-  "sha256": "25c07205b0754dad4afca6047205d3924733fd047d51ee51cfb9fe2b2d062dd6",
-  "notes": "Wartende Aktionen, Abschnittsanzeige"
+  "version": "V1.46",
+  "file": "FogMix_Setup_V1.46.exe",
+  "sha256": "6721af2f3b971f2bfed93cf7fee23bca1f197cdc42f8dce3e58317d9f4ff8185",
+  "notes": "Phrasen-Sync, Phrasen-Pads, Einstiegspunkt"
 }
