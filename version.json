@@ -1,6 +1,6 @@
 {
-  "version": "V1.54",
-  "file": "FogMix_Setup_V1.54.exe",
-  "sha256": "f02825fbdd3d07e1be25240344a66e2593d254aabc2117405fdf94c0d68c3d10",
-  "notes": "Lautheit nach LUFS"
+  "version": "V1.55",
+  "file": "FogMix_Setup_V1.55.exe",
+  "sha256": "d75d7d6a14ee49da0a239fc27acc42178cfcfc1c43a26737ffecf59152bcab22",
+  "notes": "Countdown-Ring"
 }
