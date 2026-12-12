@@ -1,6 +1,6 @@
 {
-  "version": "V1.36",
-  "file": "FogMix_Setup_V1.36.exe",
-  "sha256": "80342463633e76c2615a789d25c2d5ca5f0b103b466972729201726a166fdbca",
-  "notes": "Grundbeat: eigener Beat, die Titel richten sich danach (Modi, Tempo, Sidechain)"
+  "version": "V1.37",
+  "file": "FogMix_Setup_V1.37.exe",
+  "sha256": "8f21bce8da7491cd3bd838dffff27b19204e5e248de023367229e09042a7eb61",
+  "notes": "Mix-Vorschau mit Abschnittserkennung, lauterer Tick"
 }
