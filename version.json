@@ -1,6 +1,6 @@
 {
-  "version": "V1.34",
-  "file": "FogMix_Setup_V1.34.exe",
-  "sha256": "e36007631e5db28b5eb6056c260201844419a10914d178f7c85003d20ffbfa46",
-  "notes": "Update-R\u00fcckfall: Setup direkt laden, wenn der Dienst nicht antwortet."
+  "version": "V1.35",
+  "file": "FogMix_Setup_V1.35.exe",
+  "sha256": "10306b5c670ad729d57235f754d089e3bd2420014871e37e539da50b109c4f0f",
+  "notes": "Dienst bleibt an solange FogMix offen ist, Protokoll, automatischer Neustart des Dienstes"
 }
