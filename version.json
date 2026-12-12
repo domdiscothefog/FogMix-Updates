@@ -1,6 +1,6 @@
 {
-  "version": "V1.35",
-  "file": "FogMix_Setup_V1.35.exe",
-  "sha256": "10306b5c670ad729d57235f754d089e3bd2420014871e37e539da50b109c4f0f",
-  "notes": "Dienst bleibt an solange FogMix offen ist, Protokoll, automatischer Neustart des Dienstes"
+  "version": "V1.36",
+  "file": "FogMix_Setup_V1.36.exe",
+  "sha256": "80342463633e76c2615a789d25c2d5ca5f0b103b466972729201726a166fdbca",
+  "notes": "Grundbeat: eigener Beat, die Titel richten sich danach (Modi, Tempo, Sidechain)"
 }
