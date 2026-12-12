@@ -1,6 +1,6 @@
 {
-  "version": "V1.40",
-  "file": "FogMix_Setup_V1.40.exe",
-  "sha256": "d2984fb437c86c01608bd2d8d59ed1ab07c8e285035ac346827cf96759fbcc2e",
-  "notes": "Neu gestaltetes Update-Fenster"
+  "version": "V1.41",
+  "file": "FogMix_Setup_V1.41.exe",
+  "sha256": "e2816423cd1afea5e31da2d486d6bbe80455610a37d5e8fef4488611999e063c",
+  "notes": "Klang-Voreinstellungen mit Lautheitsausgleich"
 }
