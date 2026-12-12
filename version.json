@@ -1,6 +1,6 @@
 {
-  "version": "V1.61",
-  "file": "FogMix_Setup_V1.61.exe",
-  "sha256": "76590f07be30530902e2c1d3fd7af2a58f513476c774f1b4beac325647961fc7",
-  "notes": "Korrekturen und GitHub-Link"
+  "version": "V1.62",
+  "file": "FogMix_Setup_V1.62.exe",
+  "sha256": "3b786a1e6f31f7a7e2f0ff5ec9a476d6a1668ca3f24c415f1e10992d51601aa0",
+  "notes": "Einheitliche Fenster, Controller"
 }
