@@ -1,6 +1,6 @@
 {
-  "version": "V1.77",
-  "file": "FogMix_Setup_V1.77.exe",
-  "sha256": "7e1cc544f81d877fcbef71c2534540b3fe824e618de58a5e2972c67609081709",
-  "notes": "Sparmodus bei hoher Rechnerlast"
+  "version": "V1.78",
+  "file": "FogMix_Setup_V1.78.exe",
+  "sha256": "fe20c5772095a7eab4787608ddf910ef7b2657961ffcfbe5c82c6b6f5ef22190",
+  "notes": "Analyse-Anzeige"
 }
