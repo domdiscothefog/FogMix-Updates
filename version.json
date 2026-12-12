@@ -1,6 +1,6 @@
 {
-  "version": "V1.37",
-  "file": "FogMix_Setup_V1.37.exe",
-  "sha256": "8f21bce8da7491cd3bd838dffff27b19204e5e248de023367229e09042a7eb61",
-  "notes": "Mix-Vorschau mit Abschnittserkennung, lauterer Tick"
+  "version": "V1.38",
+  "file": "FogMix_Setup_V1.38.exe",
+  "sha256": "ef6f5b9decb187919a08ef9ce519afc6a03b4dd7e466d22f07e899ecc7fc2395",
+  "notes": "Pioneer DDJ-200 als Controller"
 }
