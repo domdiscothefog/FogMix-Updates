@@ -1,6 +1,6 @@
 {
-  "version": "V1.69",
-  "file": "FogMix_Setup_V1.69.exe",
-  "sha256": "024cf4d310d32e4b2f20841647034b6b9089fec91d47c3cb612ddc3455443361",
-  "notes": "Titelauswahl je Veranstaltung"
+  "version": "V1.70",
+  "file": "FogMix_Setup_V1.70.exe",
+  "sha256": "3854ac041cc8d8704f9352f0d26e9c984480fc9142b43447280fd151769a5973",
+  "notes": "Automix und Quick Mix lernen voneinander"
 }
