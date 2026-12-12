@@ -1,6 +1,6 @@
 {
-  "version": "V1.70",
-  "file": "FogMix_Setup_V1.70.exe",
-  "sha256": "3854ac041cc8d8704f9352f0d26e9c984480fc9142b43447280fd151769a5973",
-  "notes": "Automix und Quick Mix lernen voneinander"
+  "version": "V1.71",
+  "file": "FogMix_Setup_V1.71.exe",
+  "sha256": "5556405073fbb769be67edfaefc710ca492d5dd5f994afe02222330234ecc000",
+  "notes": "Mehr \u00dcbergangsarten im Quick Mix"
 }
