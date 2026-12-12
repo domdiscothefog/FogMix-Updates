@@ -1,6 +1,6 @@
 {
-  "version": "V1.44",
-  "file": "FogMix_Setup_V1.44.exe",
-  "sha256": "2bfd38b43560f7adf5e25dffc12687f511cbd0fd1c6102e3099a8e2a929921ef",
-  "notes": "Browserwahl Edge/Chrome"
+  "version": "V1.45",
+  "file": "FogMix_Setup_V1.45.exe",
+  "sha256": "25c07205b0754dad4afca6047205d3924733fd047d51ee51cfb9fe2b2d062dd6",
+  "notes": "Wartende Aktionen, Abschnittsanzeige"
 }
