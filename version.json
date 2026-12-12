@@ -1,6 +1,6 @@
 {
-  "version": "V1.63",
-  "file": "FogMix_Setup_V1.63.exe",
-  "sha256": "cfce909de74debd2bd4e032fc57bd64003ac421c760a9fb68a2ff3f1bd550377",
-  "notes": "Quick Mix: echte \u00dcberg\u00e4nge"
+  "version": "V1.64",
+  "file": "FogMix_Setup_V1.64.exe",
+  "sha256": "c2cbe77e167c0b83cdfab7a78586da5426df0e90c3e2d75f00a51f900c14649e",
+  "notes": "Quick Mix mit Bewertung und Lernen"
 }
