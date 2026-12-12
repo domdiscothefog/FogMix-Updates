@@ -1,6 +1,6 @@
 {
-  "version": "V1.75",
-  "file": "FogMix_Setup_V1.75.exe",
-  "sha256": "92244ed6d6293e4064ba8fd76677f967f45941ef0e7895cb84f962808c8aa524",
-  "notes": "Kopfzeile passt wieder"
+  "version": "V1.76",
+  "file": "FogMix_Setup_V1.76.exe",
+  "sha256": "e0df8b7c64bf25ee927a742284597362487288ebbd33cf4bf60b8c8f75eb47a6",
+  "notes": "Abschnittsanfang taktgenau"
 }
