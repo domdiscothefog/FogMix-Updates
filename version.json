@@ -1,6 +1,6 @@
 {
-  "version": "V1.91",
-  "file": "FogMix_Setup_V1.91.exe",
-  "sha256": "3f58758142bd541d0a76231258bae7c5c57fa57b5b8b24dcefd36147426856ef",
-  "notes": "Automatische Sicherung bei jedem Start"
+  "version": "V1.92",
+  "file": "FogMix_Setup_V1.92.exe",
+  "sha256": "1e8f7357d98ed7487fd1fa0d14ef6fb78775b69ca5f12944eafec215b8d9405a",
+  "notes": "Titel und Interpret in der Liste immer sichtbar"
 }
