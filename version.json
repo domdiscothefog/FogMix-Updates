@@ -1,6 +1,6 @@
 {
-  "version": "V1.90",
-  "file": "FogMix_Setup_V1.90.exe",
-  "sha256": "4ea2241b582bd8454cdda5147340ab7b8181fe33ed0435cd53ac7b7079f08744",
-  "notes": "Gemeinsam lernen standardm\u00e4\u00dfig an"
+  "version": "V1.91",
+  "file": "FogMix_Setup_V1.91.exe",
+  "sha256": "3f58758142bd541d0a76231258bae7c5c57fa57b5b8b24dcefd36147426856ef",
+  "notes": "Automatische Sicherung bei jedem Start"
 }
