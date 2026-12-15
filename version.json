@@ -1,6 +1,6 @@
 {
-  "version": "V1.92",
-  "file": "FogMix_Setup_V1.92.exe",
-  "sha256": "1e8f7357d98ed7487fd1fa0d14ef6fb78775b69ca5f12944eafec215b8d9405a",
-  "notes": "Titel und Interpret in der Liste immer sichtbar"
+  "version": "V1.93",
+  "file": "FogMix_Setup_V1.93.exe",
+  "sha256": "461c3406c27e06a2ffedde5387a375f7bdfd079ab83235ecad85904282ea46f0",
+  "notes": "Stimmung (Vibe) je Titel"
 }
