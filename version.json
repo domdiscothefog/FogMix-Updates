@@ -1,6 +1,6 @@
 {
-  "version": "V1.97",
-  "file": "FogMix_Setup_V1.97.exe",
-  "sha256": "1083109141b7b8198ea2606ae86470fc7e5da5389a1f288865769dbbc454c032",
-  "notes": "Name im Portal, Startmeldung, Updates \u00fcber das FeldCloud-Portal; Dienst im Setup erneuert"
+  "version": "V1.98",
+  "file": "FogMix_Setup_V1.98.exe",
+  "sha256": "4ba70f2af9706a470d4f32621bcb0bf63bf494de0ec432b72105290f43e92ea1",
+  "notes": "Kontaktdaten (freiwillig) und R\u00fcckmeldung an den Anbieter \u00fcber das FeldCloud-Portal"
 }
