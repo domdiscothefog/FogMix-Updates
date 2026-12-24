@@ -1,6 +1,6 @@
 {
-  "version": "V1.98",
-  "file": "FogMix_Setup_V1.98.exe",
-  "sha256": "4ba70f2af9706a470d4f32621bcb0bf63bf494de0ec432b72105290f43e92ea1",
-  "notes": "Kontaktdaten (freiwillig) und R\u00fcckmeldung an den Anbieter \u00fcber das FeldCloud-Portal"
+  "version": "V1.99",
+  "file": "FogMix_Setup_V1.99.exe",
+  "sha256": "596018d9ec7f665e8331399aaf3f5486fcf214bae5cfe475d167e854c812dcca",
+  "notes": "Kontaktformular sauber ausgerichtet, Beschriftungen nicht mehr abgeschnitten"
 }
