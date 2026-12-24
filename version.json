@@ -1,6 +1,6 @@
 {
-  "version": "V2.00",
-  "file": "FogMix_Setup_V2.00.exe",
-  "sha256": "70386f8a87a502477bb0f8b54b69d9246c78937fd3eadcaf67f20539274acbba",
-  "notes": "Abfrage nach Name und Kontaktdaten kommt gleich nach der Installation"
+  "version": "V2.01",
+  "file": "FogMix_Setup_V2.01.exe",
+  "sha256": "204f678aa84ab2d795f83c2322d47e44fa1edf61213c64fa71d0cd02967322a6",
+  "notes": "Beim Beenden fragt ein kleines Fenster nach Rueckmeldung"
 }
