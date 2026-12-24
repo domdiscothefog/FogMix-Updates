@@ -1,6 +1,6 @@
 {
-  "version": "V1.99",
-  "file": "FogMix_Setup_V1.99.exe",
-  "sha256": "596018d9ec7f665e8331399aaf3f5486fcf214bae5cfe475d167e854c812dcca",
-  "notes": "Kontaktformular sauber ausgerichtet, Beschriftungen nicht mehr abgeschnitten"
+  "version": "V2.00",
+  "file": "FogMix_Setup_V2.00.exe",
+  "sha256": "70386f8a87a502477bb0f8b54b69d9246c78937fd3eadcaf67f20539274acbba",
+  "notes": "Abfrage nach Name und Kontaktdaten kommt gleich nach der Installation"
 }
