@@ -1,7 +1,7 @@
 {
- "version": "V0.19",
- "file": "FogMix_Nativ_V0.19.exe",
- "size": 2752512,
- "sha256": "0fce6820b16c7b0ac3d8e93d2d8f8a217711844ff0a4ab8b04991109a90333ef",
- "notes": "Rechtsklick-Menü geht jetzt in der ganzen Zeile. Fehler vom FogPortal werden mit Code angezeigt."
+ "version": "V0.20",
+ "file": "FogMix_Nativ_V0.20.exe",
+ "size": 2756096,
+ "sha256": "c06e840ff7613995c60d109171cec4f46ad29aa104a6a3cedf2b7b8f63bbad8b",
+ "notes": "Neu: Knopf TON hält die Tonhöhe beim Tempoändern."
 }
