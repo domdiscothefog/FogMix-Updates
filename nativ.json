@@ -1,7 +1,7 @@
 {
- "version": "V0.31",
- "file": "FogMix_Nativ_V0.31.exe",
- "size": 2893312,
- "sha256": "a3608a340ca8b9f85757ce858652538e167d462feae51cdf918baea1f07174d2",
- "notes": "Neu: Spalten Länge und Genre in der Titelliste."
+ "version": "V0.32",
+ "file": "FogMix_Nativ_V0.32.exe",
+ "size": 2895872,
+ "sha256": "6ef5a477784e7e40498f6696c2c6e1b699476cfe76a67efd1a629627d3a2fcda",
+ "notes": "Neu: Quick Mix - jeder Titel läuft nur 30 bis 90 Sekunden, dann wird weitergemischt."
 }
