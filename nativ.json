@@ -1,7 +1,7 @@
 {
- "version": "V0.25",
- "file": "FogMix_Nativ_V0.25.exe",
- "size": 2828800,
- "sha256": "8500fe9376628641a39c9b199bea93a308e83e4a64706737c5f7fa95561b4fa4",
- "notes": "Neu: Hilfe & Probleme; das Portal heißt jetzt FogCloud"
+ "version": "V0.26",
+ "file": "FogMix_Nativ_V0.26.exe",
+ "size": 2829312,
+ "sha256": "adc030e8dbf1a97a880668fcd078ec94355bd67d4f66a3a80a3af136a018321a",
+ "notes": "Richtige Windows-Installation mit Setup, Startmenü, Desktop-Symbol und Deinstallieren."
 }
