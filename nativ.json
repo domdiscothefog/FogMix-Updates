@@ -1,7 +1,7 @@
 {
- "version": "V0.14",
- "file": "FogMix_Nativ_V0.14.exe",
- "size": 2671616,
- "sha256": "3d1b9bea460946505f9e178409e9658a9bcd70a935703073b1a5d24b797a8fde",
- "notes": "Wellen und Teller laufen ruhiger."
+ "version": "V0.15",
+ "file": "FogMix_Nativ_V0.15.exe",
+ "size": 2674176,
+ "sha256": "787b89fee3ab565ace91f9696f0f0b62d9f10fc77215dbc2c27167695acd3f90",
+ "notes": "Meldungen sind vollständig lesbar, Sync nennt den Grund."
 }
