@@ -1,7 +1,7 @@
 {
- "version": "V0.28",
- "file": "FogMix_Nativ_V0.28.exe",
- "size": 2854912,
- "sha256": "c3446e3d507d5b13469a7626a1374adf46369d8cf735366dd52a67578b83e0af",
- "notes": "Neuer Name: FogMix Nativ heisst jetzt FogMix App."
+ "version": "V0.29",
+ "file": "FogMix_Nativ_V0.29.exe",
+ "size": 2862080,
+ "sha256": "b89fa88472c2717ff18c4b7b2148a79369fc04350a110112070964ab25de2798",
+ "notes": "Neu: Beatraster je Titel von Hand verschieben (Pads, Reiter RASTER). Versionsanzeige oben nicht mehr abgeschnitten."
 }
