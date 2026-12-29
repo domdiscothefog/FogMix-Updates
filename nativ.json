@@ -1,7 +1,7 @@
 {
- "version": "V0.20",
- "file": "FogMix_Nativ_V0.20.exe",
- "size": 2756096,
- "sha256": "c06e840ff7613995c60d109171cec4f46ad29aa104a6a3cedf2b7b8f63bbad8b",
- "notes": "Neu: Knopf TON hält die Tonhöhe beim Tempoändern."
+ "version": "V0.21",
+ "file": "FogMix_Nativ_V0.21.exe",
+ "size": 2777600,
+ "sha256": "be07e9cfc4e1c5bf8a704faec44fb8ff721af3efa521460a37e12054dbdb8366",
+ "notes": "Neu: Kontakt und Rückmeldung ans FogPortal, Abfrage beim Beenden."
 }
