@@ -1,7 +1,7 @@
 {
- "version": "V0.16",
- "file": "FogMix_Nativ_V0.16.exe",
- "size": 2697216,
- "sha256": "7ff2925234c99018c16641662ce8e0281803f289be6f76c565681f3ae8feb7c3",
- "notes": "Neu: Mikrofon mit Absenkung der Musik und Aufnahme als WAV."
+ "version": "V0.17",
+ "file": "FogMix_Nativ_V0.17.exe",
+ "size": 2739712,
+ "sha256": "e36ad0afec6cce35533a2c7939587bf99113086a4d3238e11f7d7ccbc8693925",
+ "notes": "Neu: BPM und Tonart für die Bibliothek, Spalten sortierbar."
 }
