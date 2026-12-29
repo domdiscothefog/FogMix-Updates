@@ -1,7 +1,7 @@
 {
- "version": "V0.34",
- "file": "FogMix_Nativ_V0.34.exe",
- "size": 2924544,
- "sha256": "ad847329194cf03759629436c1cc0825e47f786cec2f44324fb854b6a40721ae",
- "notes": "Countdown am Deck: Takte bis zum nächsten Abschnitt."
+ "version": "V0.35",
+ "file": "FogMix_Nativ_V0.35.exe",
+ "size": 2930176,
+ "sha256": "ae5671d80f1e8af1fcb397e6647c373fbe8b6696bb1d7ae6b6bda5e6a9f3da4c",
+ "notes": "Notfall-Knopf: mischt sofort weich auf die Liste Notfall."
 }
