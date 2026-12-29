@@ -1,7 +1,7 @@
 {
- "version": "V0.18",
- "file": "FogMix_Nativ_V0.18.exe",
- "size": 2748416,
- "sha256": "91544d6fbb2f99cf5307d0e6d51f7907cdc409e0c7bd48e08044ad14c2720f96",
- "notes": "Neu: Knopf Passend zeigt Titel, die in Tempo und Tonart zum laufenden Deck passen."
+ "version": "V0.19",
+ "file": "FogMix_Nativ_V0.19.exe",
+ "size": 2752512,
+ "sha256": "0fce6820b16c7b0ac3d8e93d2d8f8a217711844ff0a4ab8b04991109a90333ef",
+ "notes": "Rechtsklick-Menü geht jetzt in der ganzen Zeile. Fehler vom FogPortal werden mit Code angezeigt."
 }
