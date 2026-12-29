@@ -1,7 +1,7 @@
 {
- "version": "V0.29",
- "file": "FogMix_Nativ_V0.29.exe",
- "size": 2862080,
- "sha256": "b89fa88472c2717ff18c4b7b2148a79369fc04350a110112070964ab25de2798",
- "notes": "Neu: Beatraster je Titel von Hand verschieben (Pads, Reiter RASTER). Versionsanzeige oben nicht mehr abgeschnitten."
+ "version": "V0.30",
+ "file": "FogMix_Nativ_V0.30.exe",
+ "size": 2873344,
+ "sha256": "199d8b3685944d44ce9967e7fc344e47b0302ff199c1e17871c9e812ca2a9bd3",
+ "notes": "Neu: Knopf + Dateien - einzelne Titel in die Bibliothek nehmen."
 }
