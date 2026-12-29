@@ -1,7 +1,7 @@
 {
- "version": "V0.30",
- "file": "FogMix_Nativ_V0.30.exe",
- "size": 2873344,
- "sha256": "199d8b3685944d44ce9967e7fc344e47b0302ff199c1e17871c9e812ca2a9bd3",
- "notes": "Neu: Knopf + Dateien - einzelne Titel in die Bibliothek nehmen."
+ "version": "V0.31",
+ "file": "FogMix_Nativ_V0.31.exe",
+ "size": 2893312,
+ "sha256": "a3608a340ca8b9f85757ce858652538e167d462feae51cdf918baea1f07174d2",
+ "notes": "Neu: Spalten Länge und Genre in der Titelliste."
 }
