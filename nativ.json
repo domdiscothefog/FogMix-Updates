@@ -1,7 +1,7 @@
 {
- "version": "V0.23",
- "file": "FogMix_Nativ_V0.23.exe",
- "size": 2804736,
- "sha256": "0be08d812fc48409f50cba2907c74e7022e1426fca71b418d91775067139b4b8",
- "notes": "Neu: Spotify- oder Deezer-Liste (CSV/Text) einlesen"
+ "version": "V0.24",
+ "file": "FogMix_Nativ_V0.24.exe",
+ "size": 2824704,
+ "sha256": "b2e8c47327ebb7e89d0cdfb694e716c5318e6e1aa12bfdff9608f08ef338552c",
+ "notes": "Neu: Sicherung speichern und laden, tägliche Sicherung"
 }
