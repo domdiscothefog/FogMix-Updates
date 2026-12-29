@@ -1,7 +1,7 @@
 {
- "version": "V0.12",
- "file": "FogMix_Nativ_V0.12.exe",
- "size": 2592768,
- "sha256": "a1e103d5c8a1179697e19209e0d92223fdfb12e5840071252f1f34880641e0e8",
- "notes": "Neu: gespeicherte Listen, Bewertungen mit Sternen und Verlauf."
+ "version": "V0.13",
+ "file": "FogMix_Nativ_V0.13.exe",
+ "size": 2670592,
+ "sha256": "536992874cbe53cb508bc084f230566491607a0cabfcb589b6b551681bbbf8b8",
+ "notes": "Neu: Playlisten im FogPortal ablegen und holen (sobald das Portal eingerichtet ist)."
 }
