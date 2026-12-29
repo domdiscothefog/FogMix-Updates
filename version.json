@@ -1,6 +1,6 @@
 {
-  "version": "V2.03",
-  "file": "FogMix_Setup_V2.03.exe",
-  "sha256": "8aab41820bc3a97470ccd88fd376f903d994c2e451dd47f7950517ebaf840f56",
-  "notes": "Neu: echte Stems, Programm FogMix Stems, Namen und Tags aufraeumen"
+  "version": "V2.05",
+  "file": "FogMix_Setup_V2.05.exe",
+  "sha256": "2bb15473440e6b1e01071eceac560dd447b1bcfcbf29cdd451ffc24ef3e61002",
+  "notes": "Heißt jetzt FogMix Browser. Portal ist jetzt die FogCloud (neu anmelden und dort zuordnen)."
 }
