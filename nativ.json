@@ -1,7 +1,7 @@
 {
- "version": "V0.22",
- "file": "FogMix_Nativ_V0.22.exe",
- "size": 2782720,
- "sha256": "9f710cb53abe0e1ef4b97a5f91b84ed372b2c0b4e982e420a1cca8f18be58662",
- "notes": "Neu: Lautstärke angleichen (laute und leise Titel werden gleich laut)"
+ "version": "V0.23",
+ "file": "FogMix_Nativ_V0.23.exe",
+ "size": 2804736,
+ "sha256": "0be08d812fc48409f50cba2907c74e7022e1426fca71b418d91775067139b4b8",
+ "notes": "Neu: Spotify- oder Deezer-Liste (CSV/Text) einlesen"
 }
