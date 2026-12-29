@@ -1,7 +1,7 @@
 {
- "version": "V0.33",
- "file": "FogMix_Nativ_V0.33.exe",
- "size": 2922496,
- "sha256": "8ddcd33400c315709ffe40aa7b36b50e0648957df710fe1e396aadd59cca1989",
- "notes": "Mix-Vorschau wie in FogMix Browser, mit Intro, Aufbau, Drop, Break und Outro. Anzeige 'Übergang in' ist wieder sichtbar."
+ "version": "V0.34",
+ "file": "FogMix_Nativ_V0.34.exe",
+ "size": 2924544,
+ "sha256": "ad847329194cf03759629436c1cc0825e47f786cec2f44324fb854b6a40721ae",
+ "notes": "Countdown am Deck: Takte bis zum nächsten Abschnitt."
 }
