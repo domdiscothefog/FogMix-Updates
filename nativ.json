@@ -1,7 +1,7 @@
 {
- "version": "V0.17",
- "file": "FogMix_Nativ_V0.17.exe",
- "size": 2739712,
- "sha256": "e36ad0afec6cce35533a2c7939587bf99113086a4d3238e11f7d7ccbc8693925",
- "notes": "Neu: BPM und Tonart für die Bibliothek, Spalten sortierbar."
+ "version": "V0.18",
+ "file": "FogMix_Nativ_V0.18.exe",
+ "size": 2748416,
+ "sha256": "91544d6fbb2f99cf5307d0e6d51f7907cdc409e0c7bd48e08044ad14c2720f96",
+ "notes": "Neu: Knopf Passend zeigt Titel, die in Tempo und Tonart zum laufenden Deck passen."
 }
