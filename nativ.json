@@ -1,7 +1,7 @@
 {
- "version": "V0.32",
- "file": "FogMix_Nativ_V0.32.exe",
- "size": 2895872,
- "sha256": "6ef5a477784e7e40498f6696c2c6e1b699476cfe76a67efd1a629627d3a2fcda",
- "notes": "Neu: Quick Mix - jeder Titel läuft nur 30 bis 90 Sekunden, dann wird weitergemischt."
+ "version": "V0.33",
+ "file": "FogMix_Nativ_V0.33.exe",
+ "size": 2922496,
+ "sha256": "8ddcd33400c315709ffe40aa7b36b50e0648957df710fe1e396aadd59cca1989",
+ "notes": "Mix-Vorschau wie in FogMix Browser, mit Intro, Aufbau, Drop, Break und Outro. Anzeige 'Übergang in' ist wieder sichtbar."
 }
