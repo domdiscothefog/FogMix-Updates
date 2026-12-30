@@ -1,7 +1,7 @@
 {
- "version": "V0.60",
- "file": "FogMix_Nativ_V0.60.exe",
- "size": 3403264,
- "sha256": "effcf282f3cafca656d134bac246b13857deea91f65ae288bbcfbeb66e21bc4d",
- "notes": "Neu: Einstieg (Mithören) - erkennt, was gerade läuft, und schlägt passende Titel vor."
+ "version": "V0.61",
+ "file": "FogMix_Nativ_V0.61.exe",
+ "size": 3510272,
+ "sha256": "d2e825caf21e031567ff9940ab3128d755035a31d1309a6822883b1580eefb5f",
+ "notes": "Neu: Handy-Wünsche - Gäste im selben WLAN schicken Musikwünsche per QR-Code."
 }
