@@ -1,7 +1,7 @@
 {
- "version": "V0.50",
- "file": "FogMix_Nativ_V0.50.exe",
- "size": 3011072,
- "sha256": "62ddcf07500ecf01ac98f78b82749db8b76c2776842c43577f8f0efcc4391df3",
- "notes": "Neu: Mix-Auswertung und Start-Protokoll unter Einstellungen"
+ "version": "V0.51",
+ "file": "FogMix_Nativ_V0.51.exe",
+ "size": 3017728,
+ "sha256": "258c3301abb56174d5ee7f607205d4ee8e3c28ce860e0f5371074a548891f569",
+ "notes": "Neu: Interpret und Titel werden besser aus dem Dateinamen gelesen"
 }
