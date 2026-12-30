@@ -1,7 +1,7 @@
 {
- "version": "V0.63",
- "file": "FogMix_Nativ_V0.63.exe",
- "size": 3553792,
- "sha256": "8385c82294de3ce54dc1a2c5b12cdcad6930297462a3653fb013500ade738f25",
- "notes": "Neu: Visuals-Fenster für den zweiten Bildschirm oder Beamer."
+ "version": "V0.64",
+ "file": "FogMix_Nativ_V0.64.exe",
+ "size": 3560960,
+ "sha256": "abcf4fcafb06a0b5697a1fb1f42d55ff1bd4bda41acf25bbc71d2c43384fe28c",
+ "notes": "Neu: Anzeige im Netzwerk - das Visuals-Bild auf anderen Geräten im Browser ansehen."
 }
