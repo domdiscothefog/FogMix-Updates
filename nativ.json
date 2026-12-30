@@ -1,7 +1,7 @@
 {
- "version": "V0.66",
- "file": "FogMix_Nativ_V0.66.exe",
- "size": 3574272,
- "sha256": "c2e04f1fa5a093259daed4b3ffa752e500c241b7ea692cd5ca09b9a2e15606d7",
- "notes": "FogCloud-Anmeldung steht auch unter Einstellungen, Lizenz"
+ "version": "V0.67",
+ "file": "FogMix_Nativ_V0.67.exe",
+ "size": 3586560,
+ "sha256": "bde93b56c56f3b2730d28863879e918778563f39282e4a6787cb9c9f97b7df1d",
+ "notes": "Einstellungen neu gestaltet: klare Knöpfe, Symbole, Gruppen und Kästen"
 }
