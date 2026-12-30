@@ -1,6 +1,6 @@
 {
-  "version": "V2.05",
-  "file": "FogMix_Setup_V2.05.exe",
-  "sha256": "2bb15473440e6b1e01071eceac560dd447b1bcfcbf29cdd451ffc24ef3e61002",
-  "notes": "Heißt jetzt FogMix Browser. Portal ist jetzt die FogCloud (neu anmelden und dort zuordnen)."
+  "version": "V2.06",
+  "file": "FogMix_Setup_V2.06.exe",
+  "sha256": "2ad1a81f642f4448584f986e826d3e1dbe0fb9b9191473adb18b33ef878ebf5f",
+  "notes": "FogCloud steht unter Lizenzen; Jetzt pr\u00fcfen fragt wirklich nach und zeigt das Ergebnis."
 }
