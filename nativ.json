@@ -1,7 +1,7 @@
 {
- "version": "V0.59",
- "file": "FogMix_Nativ_V0.59.exe",
- "size": 3340288,
- "sha256": "57b94cda37c8a5204738396e18a7fbf9bd059ab52503e7dcadd56b125acde4d3",
- "notes": "4-Kanal-Soundkarte: Saal auf 1/2, Kopfhörer auf 3/4"
+ "version": "V0.60",
+ "file": "FogMix_Nativ_V0.60.exe",
+ "size": 3403264,
+ "sha256": "effcf282f3cafca656d134bac246b13857deea91f65ae288bbcfbeb66e21bc4d",
+ "notes": "Neu: Einstieg (Mithören) - erkennt, was gerade läuft, und schlägt passende Titel vor."
 }
