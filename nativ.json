@@ -1,7 +1,7 @@
 {
- "version": "V0.67",
- "file": "FogMix_Nativ_V0.67.exe",
- "size": 3586560,
- "sha256": "bde93b56c56f3b2730d28863879e918778563f39282e4a6787cb9c9f97b7df1d",
- "notes": "Einstellungen neu gestaltet: klare Knöpfe, Symbole, Gruppen und Kästen"
+ "version": "V0.68",
+ "file": "FogMix_Nativ_V0.68.exe",
+ "size": 3587584,
+ "sha256": "5cfdf7a47f3ee57c26e89f5d8f20b49c76f5a5d80ce37dd3271984024aface10",
+ "notes": "Automix-Liste als eigene Spalte, Vorschläge mit ruhiger / halten / steigern"
 }
