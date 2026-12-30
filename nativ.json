@@ -1,7 +1,7 @@
 {
- "version": "V0.56",
- "file": "FogMix_Nativ_V0.56.exe",
- "size": 3291136,
- "sha256": "3082958abc5047914c0ff702ce8b651654726458da074049ba95f288389b68e0",
- "notes": "Hilfe im Programm mit Bildern (markierte Knöpfe), neuer Punkt Überblick"
+ "version": "V0.57",
+ "file": "FogMix_Nativ_V0.57.exe",
+ "size": 3319296,
+ "sha256": "bf7eecf547367095354a42d3236c2fe7725db84489e5fc24fb182baac267a27d",
+ "notes": "Interpret und Titel aus den MP3-Tags, Tauschen per Rechtsklick"
 }
