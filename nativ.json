@@ -1,7 +1,7 @@
 {
- "version": "V0.48",
- "file": "FogMix_Nativ_V0.48.exe",
- "size": 2969600,
- "sha256": "29161b7a885c54a17b22d88849fc64e0961d3cdb1f9538ce8ecb2ce3a8dcb8e8",
- "notes": "Filter-Effekt: Standard, Weich, Resonanz, Crush, Verzerrt"
+ "version": "V0.49",
+ "file": "FogMix_Nativ_V0.49.exe",
+ "size": 2971648,
+ "sha256": "0a4239e71ca1239d2aa0b07eb25020d63f2a96b1f69fa48eb5617c965830027e",
+ "notes": "Farbige Abschnitte in der Übersicht, Klick springt dorthin"
 }
