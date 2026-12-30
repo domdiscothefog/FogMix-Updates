@@ -1,7 +1,7 @@
 {
- "version": "V0.61",
- "file": "FogMix_Nativ_V0.61.exe",
- "size": 3510272,
- "sha256": "d2e825caf21e031567ff9940ab3128d755035a31d1309a6822883b1580eefb5f",
- "notes": "Neu: Handy-Wünsche - Gäste im selben WLAN schicken Musikwünsche per QR-Code."
+ "version": "V0.62",
+ "file": "FogMix_Nativ_V0.62.exe",
+ "size": 3530240,
+ "sha256": "522f182024704db731becae039efaca6a983c1d268d124563db3a53758c384ba",
+ "notes": "Neu: Licht-Ausgabe per MIDI (z. B. Sunlite Suite 2) mit Licht-Knöpfen."
 }
