@@ -1,7 +1,7 @@
 {
- "version": "V0.42",
- "file": "FogMix_Nativ_V0.42.exe",
- "size": 2956800,
- "sha256": "77c63b32386c7212de3eb8f120985595543784d91952ce783cba06e452d3533c",
- "notes": "Vollbild (F11) und Tastenkürzel wie im FogMix Browser (ab Werk aus)."
+ "version": "V0.43",
+ "file": "FogMix_Nativ_V0.43.exe",
+ "size": 2957312,
+ "sha256": "89a5a4927439c3a730ede1adbd641a4da747831b13991c42ab3dc0f9ef38e184",
+ "notes": "Obergrenze für den Master-Regler (Einstellungen, Ton & Geräte)."
 }
