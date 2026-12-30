@@ -1,7 +1,7 @@
 {
- "version": "V0.71",
- "file": "FogMix_Nativ_V0.71.exe",
- "size": 3619328,
- "sha256": "5109e683bcbd7fb1f2a15d6629b275c45d4f6ce639742b2c4f1c34b32a5ce1f2",
- "notes": "Decks: Tonart, Tonarm, Vormerken, Phrasen-Sync, Phrase- und Scratch-Pads"
+ "version": "V0.72",
+ "file": "FogMix_Nativ_V0.72.exe",
+ "size": 3710976,
+ "sha256": "3c61a25aed1afdea010a5cec7e64c29dd09c5cc71509e95891753f91be52af1c",
+ "notes": "Neu: Anlass, Auswahl, Richtung, Ablauf und Energiekurve. Die Musik wird einmal neu eingelesen (Jahr)."
 }
