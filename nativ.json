@@ -1,7 +1,7 @@
 {
- "version": "V0.39",
- "file": "FogMix_Nativ_V0.39.exe",
- "size": 2943488,
- "sha256": "fb7c92f895798c9e4a919b73cbc6450542574a78b7a76d9006b4beb3aa8e0d10",
- "notes": "Farbschemen: Standard, Nacht, Club, Wald und Hell (Einstellungen, Anzeige)."
+ "version": "V0.40",
+ "file": "FogMix_Nativ_V0.40.exe",
+ "size": 2951168,
+ "sha256": "ed60df36386c9aa3eec1d9c0c57e50e658a20274b61735bb0c24a4b6fb159a0f",
+ "notes": "Klang: Voreinstellungen und Bass wie im FogMix Browser (Einstellungen, Klang)."
 }
