@@ -1,7 +1,7 @@
 {
- "version": "V0.38",
- "file": "FogMix_Nativ_V0.38.exe",
- "size": 2941440,
- "sha256": "c1ebdeef4b277ca3ef19e7207160f849ffe7a1173a00de03fa2ed8a47aa377ad",
- "notes": "Kopfleiste: Update-Knopf verdeckt den Notfall-Knopf nicht mehr."
+ "version": "V0.39",
+ "file": "FogMix_Nativ_V0.39.exe",
+ "size": 2943488,
+ "sha256": "fb7c92f895798c9e4a919b73cbc6450542574a78b7a76d9006b4beb3aa8e0d10",
+ "notes": "Farbschemen: Standard, Nacht, Club, Wald und Hell (Einstellungen, Anzeige)."
 }
