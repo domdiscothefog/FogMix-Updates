@@ -1,7 +1,7 @@
 {
- "version": "V0.69",
- "file": "FogMix_Nativ_V0.69.exe",
- "size": 3591680,
- "sha256": "24fe13d878ac12110bfdbd9a6b6e09ee0858a447d632883f4c0a65912e72d35c",
- "notes": "Zweite Leiste: Passend sortieren, Leeren, Quick, Bar-Modus, großer Master-Pegel"
+ "version": "V0.70",
+ "file": "FogMix_Nativ_V0.70.exe",
+ "size": 3604992,
+ "sha256": "40673d39695f39a0b775d7622ce4cb134a488f39959499e8a486722e9c689f76",
+ "notes": "Titel mit wanderndem Tempo werden beim Laden begradigt"
 }
