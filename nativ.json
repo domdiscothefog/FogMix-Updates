@@ -1,7 +1,7 @@
 {
- "version": "V0.72",
- "file": "FogMix_Nativ_V0.72.exe",
- "size": 3710976,
- "sha256": "3c61a25aed1afdea010a5cec7e64c29dd09c5cc71509e95891753f91be52af1c",
- "notes": "Neu: Anlass, Auswahl, Richtung, Ablauf und Energiekurve. Die Musik wird einmal neu eingelesen (Jahr)."
+ "version": "V0.73",
+ "file": "FogMix_Nativ_V0.73.exe",
+ "size": 3749888,
+ "sha256": "25586118e9dac7d69b54974e11d01995b73f0c1ebf71fa21615f3bbfbd37c8fd",
+ "notes": "Neu: fertige Listen mit 'Listen füllen' und Spielverlauf mit Speichern und Drucken."
 }
