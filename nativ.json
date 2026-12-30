@@ -1,7 +1,7 @@
 {
- "version": "V0.43",
- "file": "FogMix_Nativ_V0.43.exe",
- "size": 2957312,
- "sha256": "89a5a4927439c3a730ede1adbd641a4da747831b13991c42ab3dc0f9ef38e184",
- "notes": "Obergrenze für den Master-Regler (Einstellungen, Ton & Geräte)."
+ "version": "V0.44",
+ "file": "FogMix_Nativ_V0.44.exe",
+ "size": 2959872,
+ "sha256": "7137100c45b5d1d3119cc6d622081c6c55ff9a98ad4f9f127fb5f1364a80a904",
+ "notes": "Hotcues werden beim Laden vorgeschlagen (Start, Aufbau, Drop, Break, Outro)."
 }
