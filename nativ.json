@@ -1,7 +1,7 @@
 {
- "version": "V0.36",
- "file": "FogMix_Nativ_V0.36.exe",
- "size": 2938880,
- "sha256": "ab99751d01ad896af550725c3cc0aeced8982711ca34798916be1fa88ad2f06f",
- "notes": "Einstieg und Ausstieg je Titel: Rechtsklick auf die Titel-Übersicht am Deck."
+ "version": "V0.37",
+ "file": "FogMix_Nativ_V0.37.exe",
+ "size": 2941440,
+ "sha256": "388fc5a688a70f83caa6b68d426b20c1f904ffe6ad091ec253810e5e98d612c6",
+ "notes": "Neues Einstellungsfenster mit allen Einstellungen an einem Ort."
 }
