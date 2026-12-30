@@ -1,7 +1,7 @@
 {
- "version": "V0.55",
- "file": "FogMix_Nativ_V0.55.exe",
- "size": 3077632,
- "sha256": "4dd5827e04a03dfd34271bd449c8a6aa4a8017e28a01212f57c9ec8b392bf923",
- "notes": "Neu: Mix-Editor für eigene Übergänge"
+ "version": "V0.56",
+ "file": "FogMix_Nativ_V0.56.exe",
+ "size": 3291136,
+ "sha256": "3082958abc5047914c0ff702ce8b651654726458da074049ba95f288389b68e0",
+ "notes": "Hilfe im Programm mit Bildern (markierte Knöpfe), neuer Punkt Überblick"
 }
