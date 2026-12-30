@@ -1,7 +1,7 @@
 {
- "version": "V0.41",
- "file": "FogMix_Nativ_V0.41.exe",
- "size": 2953216,
- "sha256": "5b6c606448db184188ee2e0af8f24447fcb9e8b6b92391c23ce172ef0605e5a6",
- "notes": "Automix: Übergangsart Dynamisch und wählbarer Einstiegspunkt (Anfang, Aufbau, Drop)."
+ "version": "V0.42",
+ "file": "FogMix_Nativ_V0.42.exe",
+ "size": 2956800,
+ "sha256": "77c63b32386c7212de3eb8f120985595543784d91952ce783cba06e452d3533c",
+ "notes": "Vollbild (F11) und Tastenkürzel wie im FogMix Browser (ab Werk aus)."
 }
