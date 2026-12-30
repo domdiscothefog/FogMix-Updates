@@ -1,7 +1,7 @@
 {
- "version": "V0.37",
- "file": "FogMix_Nativ_V0.37.exe",
+ "version": "V0.38",
+ "file": "FogMix_Nativ_V0.38.exe",
  "size": 2941440,
- "sha256": "388fc5a688a70f83caa6b68d426b20c1f904ffe6ad091ec253810e5e98d612c6",
- "notes": "Neues Einstellungsfenster mit allen Einstellungen an einem Ort."
+ "sha256": "c1ebdeef4b277ca3ef19e7207160f849ffe7a1173a00de03fa2ed8a47aa377ad",
+ "notes": "Kopfleiste: Update-Knopf verdeckt den Notfall-Knopf nicht mehr."
 }
