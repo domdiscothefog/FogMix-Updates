@@ -1,7 +1,7 @@
 {
- "version": "V0.44",
- "file": "FogMix_Nativ_V0.44.exe",
- "size": 2959872,
- "sha256": "7137100c45b5d1d3119cc6d622081c6c55ff9a98ad4f9f127fb5f1364a80a904",
- "notes": "Hotcues werden beim Laden vorgeschlagen (Start, Aufbau, Drop, Break, Outro)."
+ "version": "V0.45",
+ "file": "FogMix_Nativ_V0.45.exe",
+ "size": 2961920,
+ "sha256": "da44758b35900dce84253289ee9a4ff3dc39e70972587004abca4e6892148073",
+ "notes": "Effekte im Übergang: aus, dezent oder kräftig (mit Bremse)"
 }
