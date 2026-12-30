@@ -1,7 +1,7 @@
 {
- "version": "V0.54",
- "file": "FogMix_Nativ_V0.54.exe",
- "size": 3057664,
- "sha256": "0618025a0901ba58241dd6d57ed124bb6cecd0191f21338bdd9bd8423973742d",
- "notes": "Neu: Abend-Planer unter Einstellungen"
+ "version": "V0.55",
+ "file": "FogMix_Nativ_V0.55.exe",
+ "size": 3077632,
+ "sha256": "4dd5827e04a03dfd34271bd449c8a6aa4a8017e28a01212f57c9ec8b392bf923",
+ "notes": "Neu: Mix-Editor für eigene Übergänge"
 }
