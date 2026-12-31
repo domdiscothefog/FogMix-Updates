@@ -1,7 +1,7 @@
 {
- "version": "V0.74",
- "file": "FogMix_Nativ_V0.74.exe",
- "size": 3790336,
- "sha256": "fcec6fa5b6a20625e0e438099e295e200abc3b3eed447c3c1022a00ee5bdb45c",
- "notes": "Das Handy als Fernbedienung: oben auf HANDY klicken und QR-Code scannen."
+ "version": "V0.75",
+ "file": "FogMix_Nativ_V0.75.exe",
+ "size": 3826688,
+ "sha256": "c287b4478c3fa2048d985d0165e9616da9dddbff59487b3b1c6d68a4941ded6d",
+ "notes": "Kamera: Bewegung auf der Tanzfläche messen (Knopf KAMERA oben)."
 }
