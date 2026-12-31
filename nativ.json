@@ -1,7 +1,7 @@
 {
- "version": "V0.76",
- "file": "FogMix_Nativ_V0.76.exe",
- "size": 3849728,
- "sha256": "e4dce7d3b27bf2a3b97db482afebd4c4f72ee3ab3af8eac2864ed011750e822d",
- "notes": "Musikvideos (MP4) mit Bild im Visuals-Fenster, eigenes Logo und Titelcover in den Visuals. Hinweis Testversion entfernt."
+ "version": "V0.77",
+ "file": "FogMix_Nativ_V0.77.exe",
+ "size": 3849216,
+ "sha256": "d810eddf2db56066a6f60dc6c1db4c981883b08ddad522fadef8c05140f30aad",
+ "notes": "Knopfzeilen aufgeräumt: beide oben, alles zum Automix in einer Zeile; Kontakt, Hilfe und Einstellungen rechts. Neu seit V0.75 auch Musikvideos, eigenes Logo und Cover in den Visuals."
 }
