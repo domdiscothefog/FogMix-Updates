@@ -1,7 +1,7 @@
 {
- "version": "V0.79",
- "file": "FogMix_Nativ_V0.79.exe",
- "size": 3864576,
- "sha256": "782ae942d9cce637dc2419f785ddaa2465cbe88595f7d2230f702d34c78c59ae",
- "notes": "Gäste im WLAN können zum Musikwunsch ein Bild schicken. Der Knopf HANDY heißt jetzt FERNBEDIENUNG."
+ "version": "V0.80",
+ "file": "FogMix_Nativ_V0.80.exe",
+ "size": 3870208,
+ "sha256": "340964264e359c6c398339332a7d595cb85bb916e07ed39708e74d8af79b034f",
+ "notes": "Neuer Musikwunsch wird angezeigt, Wunschliste neu gestaltet, Bilder auch über das Internet (ab FogCloud 1.18). Kontakt, Hilfe und Lizenz stehen jetzt unter Einstellungen."
 }
