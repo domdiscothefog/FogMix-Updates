@@ -1,7 +1,7 @@
 {
- "version": "V0.77",
- "file": "FogMix_Nativ_V0.77.exe",
- "size": 3849216,
- "sha256": "d810eddf2db56066a6f60dc6c1db4c981883b08ddad522fadef8c05140f30aad",
- "notes": "Knopfzeilen aufgeräumt: beide oben, alles zum Automix in einer Zeile; Kontakt, Hilfe und Einstellungen rechts. Neu seit V0.75 auch Musikvideos, eigenes Logo und Cover in den Visuals."
+ "version": "V0.78",
+ "file": "FogMix_Nativ_V0.78.exe",
+ "size": 3859456,
+ "sha256": "f9893502b593beac0e17529c3b49dd9ba595966184849c67b986842fefd683d6",
+ "notes": "Musikwünsche auch über das Internet (FogCloud)"
 }
