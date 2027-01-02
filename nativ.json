@@ -1,7 +1,7 @@
 {
- "version": "V0.81",
- "file": "FogMix_Nativ_V0.81.exe",
- "size": 3906048,
- "sha256": "d7ba6d733dfaaab1843d5a41c744956a962de2da090d889f1672ae56b24d80a1",
- "notes": "Automix-Liste mit der Maus bedienen, Genre und Fortschrittsanzeige, Fensterbreiten, größere Deck-Knöpfe, Tempo und Master zurück auf Knopfdruck, Wünsche und Vorschläge oben, bessere Wellenform"
+ "version": "V0.82",
+ "file": "FogMix_Nativ_V0.82.exe",
+ "size": 3916288,
+ "sha256": "9d3a05da7ffa68b085bc1b6431ba34591691aa3c581727ceb2a2896ba7239920",
+ "notes": "Gespielte Titel und Bewertungen gehen zur Auswertung in die FogCloud (abschaltbar unter Einstellungen, Lizenz)"
 }
