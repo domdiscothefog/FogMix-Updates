@@ -1,7 +1,7 @@
 {
- "version": "V0.80",
- "file": "FogMix_Nativ_V0.80.exe",
- "size": 3870208,
- "sha256": "340964264e359c6c398339332a7d595cb85bb916e07ed39708e74d8af79b034f",
- "notes": "Neuer Musikwunsch wird angezeigt, Wunschliste neu gestaltet, Bilder auch über das Internet (ab FogCloud 1.18). Kontakt, Hilfe und Lizenz stehen jetzt unter Einstellungen."
+ "version": "V0.81",
+ "file": "FogMix_Nativ_V0.81.exe",
+ "size": 3906048,
+ "sha256": "d7ba6d733dfaaab1843d5a41c744956a962de2da090d889f1672ae56b24d80a1",
+ "notes": "Automix-Liste mit der Maus bedienen, Genre und Fortschrittsanzeige, Fensterbreiten, größere Deck-Knöpfe, Tempo und Master zurück auf Knopfdruck, Wünsche und Vorschläge oben, bessere Wellenform"
 }
